@@ -1,40 +1,30 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "morningSnapshot": {
-    "headline": "Wall Street Records Strongest Week in Over a Year as Markets Rally; Bank of Canada Prepares 2027 Framework",
-    "summary": "Good morning, Ryan. Wall Street wrapped up its best week in over a year with a strong Friday session, while Canadian markets gained ground alongside global equities. On the domestic front, debt pressures build ahead of next year's renewal wave, and the Bank of Canada establishes its monetary policy roadmap for 2027–2031."
+    "headline": "Markets wrap up a strong week as financial pressure builds ahead of Canada's 2027 mortgage renewal wave",
+    "summary": "Wall Street and the TSX cap off a solid week of gains while Canadian debt metrics rise, putting a spotlight on variable-rate pressures and upcoming renewal hurdles."
   },
   "topStory": {
-    "category": "World",
-    "location": "New York / Global",
-    "headline": "Wall Street’s rollercoaster week was the best for markets in over a year",
-    "summary": "Stocks jumped on Wall Street Friday and nudged the market to its strongest week in more than a year, despite several days of erratic swings.",
-    "whyItMatters": "Broad equity performance sets the tone for long-term investment portfolios and reflects shifting macroeconomic confidence as we head into year-end.",
-    "explainMore": "Following several days of erratic swings, U.S. markets surged on Friday, capping off a stellar holiday-shortened week of trading.\n\nThis performance marks the strongest weekly advance for Wall Street in over a year, demonstrating underlying resilience despite ongoing volatility across global asset classes.\n\nFor long-term investors, the rebound signals sustained buyer interest even as markets navigate crosscurrents in monetary policy and economic data.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/11/CP177291349-e1795805832299.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12169002/wall-street-thanksgiving-week/"
+    "category": "Your Money",
+    "location": "Canada",
+    "headline": "Canadians’ debt rising ahead of 2027 mortgage renewal wave, says TransUnion",
+    "summary": "With a wave of mortgage renewals expected in 2027, a new TransUnion report shows Canadians are carrying more debt than ever, with non-mortgage debt accelerating fast.",
+    "whyItMatters": "As a homeowner managing a 5-year variable mortgage, accelerating household debt levels and tightening economic friction highlight the importance of monitoring rate environments closely ahead of 2027.",
+    "explainMore": "TransUnion's latest data underscores a challenging financial backdrop for Canadian households as high cost-of-living pressures persist. Non-mortgage debt is accelerating rapidly just as the broader housing market prepares for a monumental wave of mortgage renewals.\n\nFor variable-rate holders, servicing existing debt requires disciplined cash flow management. The intersection of rising consumer leverage and shifting monetary frameworks signals a tighter financial landscape for indebted homeowners.\n\nMeanwhile, structural changes at the institutional level continue to evolve, with Bank of Canada Governor Tiff Macklem announcing he will not seek a second term when his seven-year term expires in June 2027, coinciding directly with the peak renewal wave.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/11/CP173781289-e1795724464749.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12167225/canadian-debt-mortgages-transunion/"
   },
   "stories": [
     {
       "category": "Your Money",
-      "headline": "Canadians’ debt rising ahead of 2027 mortgage renewal wave, says TransUnion",
-      "summary": "With a wave of mortgage renewals expected in 2027, a new TransUnion report shows Canadians are carrying more debt than ever — and non-mortgage debt is accelerating fast.",
-      "whyItMatters": "As a homeowner with a 5-year variable mortgage, tracking national debt trends and upcoming renewal pressures provides vital context for household cash flow management.",
-      "explainMore": "A new report from TransUnion highlights that Canadian consumers are accumulating record levels of debt, driven by rapid acceleration in non-mortgage liabilities.\n\nThis growing financial strain arrives just as a massive wave of mortgage renewals approaches in 2027, posing potential headwinds for household liquidity and broader economic stability.\n\nBorrowers navigating variable-rate structures will need to closely monitor how shifting debt burdens and future interest rate trajectories intersect with their personal financial planning.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/11/CP173781289-e1795724464749.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "headline": "Project to increase Trans Mountain pipeline flows starts up ahead of schedule",
+      "summary": "A further expansion of pipeline capacity is moving forward, with additional flows starting up ahead of schedule and future phases slated for late 2028.",
+      "whyItMatters": "Energy logistics and crude oil transport capacity directly influence Canadian macroeconomic stability, trade balances, and industrial energy inputs.",
+      "explainMore": "The Trans Mountain expansion project has reached a operational milestone by starting up increased flows ahead of schedule. Further system expansions targeting an additional 210,000 barrels per day are anticipated to come online by the end of 2028, bringing total capacity to 1.19 billion barrels a day.\n\nThis increased throughput impacts western Canadian crude distribution and export routes to international markets, affecting domestic energy economics and broader trade metrics tracked in national current account summaries.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/11/d61868a545a08ffbed1ae967866026913cec367f0ff3c565fb4127258e8f5038.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Money",
-      "sourceUrl": "https://globalnews.ca/news/12167225/canadian-debt-mortgages-transunion/"
-    },
-    {
-      "category": "Canada",
-      "headline": "Plamondon condemns Kinew for calling Bill 21 ‘legislative racism’",
-      "summary": "The Supreme Court of Canada handed down a landmark decision Friday which upheld Quebec’s much debated secularism law, Bill 21.",
-      "whyItMatters": "Landmark Supreme Court rulings on provincial secularism laws shape the legal and constitutional landscape across the country.",
-      "explainMore": "The Supreme Court of Canada delivered a definitive ruling upholding Quebec's secularism legislation, known as Bill 21, on Friday.\n\nThe decision has immediately sparked sharp political debate nationwide, drawing vocal reactions from provincial leaders regarding the boundaries of provincial jurisdiction and fundamental rights.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/11/01516fd4683f018869f9602bb08e235585bc8c24f9fe0619ec8805cca6ab8c73_97963b.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12170107/plamondon-kinew-bill-21/"
+      "sourceUrl": "https://globalnews.ca/news/12169033/trans-mountain-pipeline-flow-increase/"
     }
   ],
   "markets": {
@@ -56,43 +46,43 @@
       },
       {
         "name": "CAD / USD",
-        "value": "0.7019",
+        "value": "0.7029",
         "positive": null
       }
     ],
-    "insight": "North American equities finished the week strongly, with the S&P 500 gaining 1.62% and the TSX up nearly 0.95%. Crude oil pulled back 1.52% to $137.77, while the Canadian dollar held at approximately 0.7019 USD."
+    "insight": "Wall Street wrapped up its best week in over a year following a rollercoaster stretch, while the TSX gained 0.95% to 52.19. Oil pulled back 1.52% to settle at $137.77, and the Canadian dollar held at 0.7029 USD."
   },
   "yourMoney": {
-    "headline": "Bank of Canada Lays Out 2027–2031 Monetary Policy Framework",
-    "summary": "The Bank of Canada released its Governing Council's statement on the 2027–2031 Monetary Policy Framework, detailing findings from its latest review as the central bank prepares for leadership changes with Governor Tiff Macklem stepping down in June 2027.",
-    "whyItMatters": "Long-term monetary policy frameworks dictate interest rate management and inflation control, directly impacting variable-rate mortgages and investment returns.",
-    "source": "Bank of Canada",
-    "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/renewing-canadas-monetary-policy-framework/2027-2031-monetary-policy-framework-governing-councils-statement/"
+    "headline": "Canadians ramp up non-mortgage borrowing as 2027 renewal window approaches",
+    "summary": "TransUnion reports surging consumer debt burdens alongside structural shifts in Canada's monetary policy framework.",
+    "whyItMatters": "Carrying higher leverage ahead of variable mortgage resets requires close attention to personal balance sheet resilience and interest rate trajectories.",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12167225/canadian-debt-mortgages-transunion/"
   },
   "manufacturing": {
-    "headline": "Federal Support Expands AI Compute Access and Industrial Innovation",
-    "summary": "The Government of Canada announced a $700-million expansion of the AI Compute Access Fund, backing 45 additional Canadian companies utilizing artificial intelligence to transform industrial sectors and drive technological growth.",
-    "whyItMatters": "Expanding domestic access to AI and advanced computing infrastructure directly supports automation, robotics integration, and high-tech manufacturing competitiveness in Ontario.",
+    "headline": "Federal funding announcements target regional business growth and AI integration in Ontario",
+    "summary": "FedDev Ontario moves to strengthen regional commercial innovation and industrial competitiveness.",
+    "whyItMatters": "Federal economic support programs in Southern Ontario directly influence local supply chains, automation investments, and technological upgrades relevant to advanced manufacturing.",
     "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-    "engineeringHeadline": "Engineering Feats in Canada’s Arctic Infrastructure",
-    "engineeringSummary": "New engineering insights highlight the massive design challenges behind Canada's next major Arctic build — the Grays Bay ice road project in Nunavut — which spans a 10-metre-wide corridor across tundra and waterways requiring roughly 230 bridges and culverts."
+    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/government-of-canada-to-announce-support-for-businesses-and-organizations-in-ottawa-and-surrounding-areas.html",
+    "engineeringHeadline": "CRTC action eliminates extra cellphone fees, easing operational communications barriers",
+    "engineeringSummary": "Regulatory changes eliminate extra roaming and activation fees, removing administrative friction for field engineers and mobile technical teams connecting across service territories."
   },
   "world": {
-    "headline": "FIFA Reports Security Breach Involving Business and Personal Data",
-    "summary": "FIFA disclosed that hackers gained access to business and personal information in a recent cyberattack, adding to institutional scrutiny surrounding leadership decisions.",
-    "whyItMatters": "Global organizational cyber breaches underscore the critical importance of digital security and data governance for large-scale entities.",
+    "headline": "Netanyahu and Eisenkot discuss national unity government prospect in Israel",
+    "summary": "Political discussions intensify following a proposal for a rotation arrangement regarding leadership.",
+    "whyItMatters": "Major geopolitical realignment in the Middle East carries significant implications for global energy markets, defense supply chains, and international market sentiment.",
     "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12167231/fifa-cyberattack/"
+    "sourceUrl": "https://globalnews.ca/news/12170576/netanyahu-eisenkot-meeting-national-unity-government-prospect/"
   },
   "lookingAhead": [
     {
-      "label": "Today",
-      "text": "The Quebec Court of Appeal is scheduled to rule on the legality of the oath to the King by legislators."
+      "label": "This Week",
+      "text": "Monitor ongoing corporate digital security incident updates following the Pacific Blue Cross cyber disruption."
     },
     {
-      "label": "This Week",
-      "text": "Monitor ongoing economic developments, manufacturing funding rollouts, and consumer debt tracking ahead of the 2027 mortgage renewal wave."
+      "label": "Ongoing",
+      "text": "Track broader market reactions to Wall Street's recent weekly surge and subsequent commodity price adjustments."
     }
   ]
 }
