@@ -1,42 +1,42 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "morningSnapshot": {
-    "headline": "Markets wrap up a strong week as financial pressure builds ahead of Canada's 2027 mortgage renewal wave",
-    "summary": "Wall Street and the TSX cap off a solid week of gains while Canadian debt metrics rise, putting a spotlight on variable-rate pressures and upcoming renewal hurdles."
+    "headline": "Ontario Industrial Energy Shifts, FedDev Investments, and Q3 Real GDP Growth Lead Morning Briefing",
+    "summary": "Good morning, Ryan. Here is your high-signal briefing for Monday, November 30, 2026. Real GDP grew 0.5% in the third quarter driven by domestic demand, while Ontario introduces a data center power surcharge framework and federal agencies back regional productivity."
   },
   "topStory": {
-    "category": "Your Money",
-    "location": "Canada",
-    "headline": "Canadians’ debt rising ahead of 2027 mortgage renewal wave, says TransUnion",
-    "summary": "With a wave of mortgage renewals expected in 2027, a new TransUnion report shows Canadians are carrying more debt than ever, with non-mortgage debt accelerating fast.",
-    "whyItMatters": "As a homeowner managing a 5-year variable mortgage, accelerating household debt levels and tightening economic friction highlight the importance of monitoring rate environments closely ahead of 2027.",
-    "explainMore": "TransUnion's latest data underscores a challenging financial backdrop for Canadian households as high cost-of-living pressures persist. Non-mortgage debt is accelerating rapidly just as the broader housing market prepares for a monumental wave of mortgage renewals.\n\nFor variable-rate holders, servicing existing debt requires disciplined cash flow management. The intersection of rising consumer leverage and shifting monetary frameworks signals a tighter financial landscape for indebted homeowners.\n\nMeanwhile, structural changes at the institutional level continue to evolve, with Bank of Canada Governor Tiff Macklem announcing he will not seek a second term when his seven-year term expires in June 2027, coinciding directly with the peak renewal wave.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/11/CP173781289-e1795724464749.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12167225/canadian-debt-mortgages-transunion/"
+    "category": "Local",
+    "location": "Ontario",
+    "headline": "Ford government to introduce higher electricity rate, power surcharge for new data centres",
+    "summary": "The Ontario government is moving to introduce a higher electricity rate and power surcharge for new data centres, codifying a 'data centre playbook' designed to manage the emerging industry and address mounting energy use concerns.",
+    "whyItMatters": "As an engineer in the Ontario manufacturing sector, grid capacity and industrial power pricing directly impact regional operational costs, energy predictability, and commercial competitiveness across the province.",
+    "explainMore": "The proposed legislative steps codify the province's playbook for handling high-demand data centers. As industrial and digital infrastructure demands more power from Ontario's grid, policymakers are drawing sharper lines around rate structures and consumption surcharges.\n\nFor businesses operating heavy machinery, automated equipment, and hydraulic systems within the region, monitoring provincial energy policy changes remains essential for long-term facility planning and cost management.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/08/CP176369372-1.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "source": "Global News - Hamilton",
+    "sourceUrl": "https://globalnews.ca/news/12170702/ford-government-higher-electricity-rate-power-surcharge-data-centres/"
   },
   "stories": [
     {
-      "category": "Your Money",
-      "headline": "Project to increase Trans Mountain pipeline flows starts up ahead of schedule",
-      "summary": "A further expansion of pipeline capacity is moving forward, with additional flows starting up ahead of schedule and future phases slated for late 2028.",
-      "whyItMatters": "Energy logistics and crude oil transport capacity directly influence Canadian macroeconomic stability, trade balances, and industrial energy inputs.",
-      "explainMore": "The Trans Mountain expansion project has reached a operational milestone by starting up increased flows ahead of schedule. Further system expansions targeting an additional 210,000 barrels per day are anticipated to come online by the end of 2028, bringing total capacity to 1.19 billion barrels a day.\n\nThis increased throughput impacts western Canadian crude distribution and export routes to international markets, affecting domestic energy economics and broader trade metrics tracked in national current account summaries.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/11/d61868a545a08ffbed1ae967866026913cec367f0ff3c565fb4127258e8f5038.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Money",
-      "sourceUrl": "https://globalnews.ca/news/12169033/trans-mountain-pipeline-flow-increase/"
+      "category": "Local",
+      "headline": "Municipal group, nurses push back on Ford local health board takeover bill",
+      "summary": "Ontario has proposed amendments to the Health Protection and Promotion Act (HPPA) that streamline the province's ability to assume control of local health boards, drawing pushback from municipal groups and nurses.",
+      "whyItMatters": "Affects regional governance structures across Niagara and the broader Hamilton-Lincoln service areas.",
+      "explainMore": "The proposed amendments to the HPPA grant the provincial government broader powers to step in and take administrative control of local health units. Municipal stakeholders and nursing organizations have voiced strong opposition, arguing it undermines local accountability and community-specific health responses.\n\nThe legislative debate highlights ongoing friction between provincial oversight ambitions and municipal autonomy across Ontario communities.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/08/3fd13f72756f16a20576510dba608dfaae2cf904ca8b1d452267407c736820a2.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Hamilton",
+      "sourceUrl": "https://globalnews.ca/news/12172352/municipal-group-nurses-push-back-on-ford-local-health-board-takeover-bill/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.95%",
+        "value": "▲ 0.02%",
         "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▲ 1.62%",
+        "value": "▲ 0.46%",
         "positive": true
       },
       {
@@ -46,43 +46,43 @@
       },
       {
         "name": "CAD / USD",
-        "value": "0.7029",
+        "value": "0.7007",
         "positive": null
       }
     ],
-    "insight": "Wall Street wrapped up its best week in over a year following a rollercoaster stretch, while the TSX gained 0.95% to 52.19. Oil pulled back 1.52% to settle at $137.77, and the Canadian dollar held at 0.7029 USD."
+    "insight": "Real GDP rose 0.5% in the third quarter led by domestic investment and household spending, while oil softened to $137.77 and the loonie held near 0.7007 USD."
   },
   "yourMoney": {
-    "headline": "Canadians ramp up non-mortgage borrowing as 2027 renewal window approaches",
-    "summary": "TransUnion reports surging consumer debt burdens alongside structural shifts in Canada's monetary policy framework.",
-    "whyItMatters": "Carrying higher leverage ahead of variable mortgage resets requires close attention to personal balance sheet resilience and interest rate trajectories.",
-    "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12167225/canadian-debt-mortgages-transunion/"
+    "headline": "Real GDP Rises 0.5% in Third Quarter on Stronger Domestic Demand",
+    "summary": "Statistics Canada reported that real gross domestic product rose 0.5% in the third quarter, supported by higher final domestic demand, non-residential and residential structural investments, and household spending.",
+    "whyItMatters": "For a 5-year variable mortgage holder and long-term investor, broader economic momentum and GDP growth indicators help contextualize upcoming monetary policy adjustments under the Bank of Canada's framework.",
+    "source": "Statistics Canada - Economic Accounts",
+    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130a-eng.htm"
   },
   "manufacturing": {
-    "headline": "Federal funding announcements target regional business growth and AI integration in Ontario",
-    "summary": "FedDev Ontario moves to strengthen regional commercial innovation and industrial competitiveness.",
-    "whyItMatters": "Federal economic support programs in Southern Ontario directly influence local supply chains, automation investments, and technological upgrades relevant to advanced manufacturing.",
+    "headline": "FedDev Ontario Invests $52 Million to Scale and Commercialize Regional Businesses",
+    "summary": "Minister Evan Solomon announced nearly $52 million in federal funding for 25 businesses and organizations in Ottawa and surrounding areas to scale, commercialize, and strengthen economic resilience.",
+    "whyItMatters": "Targeted federal capital injections into industrial scaling and commercialization directly support high-growth manufacturing supply chains and technological capacity across Ontario.",
     "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/government-of-canada-to-announce-support-for-businesses-and-organizations-in-ottawa-and-surrounding-areas.html",
-    "engineeringHeadline": "CRTC action eliminates extra cellphone fees, easing operational communications barriers",
-    "engineeringSummary": "Regulatory changes eliminate extra roaming and activation fees, removing administrative friction for field engineers and mobile technical teams connecting across service territories."
+    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/government-of-canada-invests-nearly-52-million-to-support-businesses-organizations-ottawa-surrounding-area.html",
+    "engineeringHeadline": "Federal Productivity Funding Targets Prairie Industrial Scale-Up",
+    "engineeringSummary": "PrairiesCan announced funding through the Business Scale-up and Productivity program supporting high-growth enterprises—including pipeline inspection and specialized manufacturing firms—to improve operational efficiency, output quality, and market reach."
   },
   "world": {
-    "headline": "Netanyahu and Eisenkot discuss national unity government prospect in Israel",
-    "summary": "Political discussions intensify following a proposal for a rotation arrangement regarding leadership.",
-    "whyItMatters": "Major geopolitical realignment in the Middle East carries significant implications for global energy markets, defense supply chains, and international market sentiment.",
+    "headline": "Canada-Led Global Defence Bank Charter Signed With Founder Rosters Open Through January 2027",
+    "summary": "International partners have signed the charter for a Canada-led global defence bank, with additional states given until the end of January 2027 to join foundational rosters.",
+    "whyItMatters": "Signals shifts in international defense financing, industrial procurement pipelines, and strategic trade frameworks among allied nations.",
     "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12170576/netanyahu-eisenkot-meeting-national-unity-government-prospect/"
+    "sourceUrl": "https://globalnews.ca/news/12171678/global-defence-bank-charter-signed/"
   },
   "lookingAhead": [
     {
-      "label": "This Week",
-      "text": "Monitor ongoing corporate digital security incident updates following the Pacific Blue Cross cyber disruption."
+      "label": "January 2027",
+      "text": "Deadline for additional states to join the founder roster of the Canada-led global defence bank charter."
     },
     {
       "label": "Ongoing",
-      "text": "Track broader market reactions to Wall Street's recent weekly surge and subsequent commodity price adjustments."
+      "text": "Monitor Ontario legislative developments regarding data centre electricity rates and provincial industrial power surcharges."
     }
   ]
 }
