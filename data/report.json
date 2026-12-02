@@ -1,88 +1,88 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "morningSnapshot": {
-    "headline": "Ontario Industrial Energy Shifts, FedDev Investments, and Q3 Real GDP Growth Lead Morning Briefing",
-    "summary": "Good morning, Ryan. Here is your high-signal briefing for Monday, November 30, 2026. Real GDP grew 0.5% in the third quarter driven by domestic demand, while Ontario introduces a data center power surcharge framework and federal agencies back regional productivity."
+    "headline": "Stelco recalls Hamilton workers as demand rises; Ontario debt surpasses $500B",
+    "summary": "Good morning Ryan. In regional industrial news, Stelco has recalled laid-back workers to its Hamilton plant following an uptick in customer demand. Meanwhile, the Ontario Auditor General revealed provincial debt has climbed past $500 billion amid heavy borrowing."
   },
   "topStory": {
     "category": "Local",
-    "location": "Ontario",
-    "headline": "Ford government to introduce higher electricity rate, power surcharge for new data centres",
-    "summary": "The Ontario government is moving to introduce a higher electricity rate and power surcharge for new data centres, codifying a 'data centre playbook' designed to manage the emerging industry and address mounting energy use concerns.",
-    "whyItMatters": "As an engineer in the Ontario manufacturing sector, grid capacity and industrial power pricing directly impact regional operational costs, energy predictability, and commercial competitiveness across the province.",
-    "explainMore": "The proposed legislative steps codify the province's playbook for handling high-demand data centers. As industrial and digital infrastructure demands more power from Ontario's grid, policymakers are drawing sharper lines around rate structures and consumption surcharges.\n\nFor businesses operating heavy machinery, automated equipment, and hydraulic systems within the region, monitoring provincial energy policy changes remains essential for long-term facility planning and cost management.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/08/CP176369372-1.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "location": "Hamilton, Ontario",
+    "headline": "Stelco’s laid-off workers are back on the job, Joly says",
+    "summary": "Stelco announced it is recalling workers to its plant in Hamilton, Ontario, crediting increased customer demand for the move.",
+    "whyItMatters": "As an operator in the Ontario hydraulic cylinder manufacturing sector, local steel demand and active regional mills directly impact your supply chain, material costs, and downstream industrial activity across the Golden Horseshoe.",
+    "explainMore": "Last month, Stelco announced it would be recalling workers to its plant in Hamilton, Ontario. Federal officials noted the move is a direct result of increased customer demand.\n\nThis localized increase in domestic steel production points to steady industrial momentum in the Hamilton and Niagara region, serving as a positive indicator for local manufacturing output as we close out the year.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/Stelco-workers-back-Joly.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Hamilton",
-    "sourceUrl": "https://globalnews.ca/news/12170702/ford-government-higher-electricity-rate-power-surcharge-data-centres/"
+    "sourceUrl": "https://globalnews.ca/news/12173475/stelco-workers-back-joly/"
   },
   "stories": [
     {
       "category": "Local",
-      "headline": "Municipal group, nurses push back on Ford local health board takeover bill",
-      "summary": "Ontario has proposed amendments to the Health Protection and Promotion Act (HPPA) that streamline the province's ability to assume control of local health boards, drawing pushback from municipal groups and nurses.",
-      "whyItMatters": "Affects regional governance structures across Niagara and the broader Hamilton-Lincoln service areas.",
-      "explainMore": "The proposed amendments to the HPPA grant the provincial government broader powers to step in and take administrative control of local health units. Municipal stakeholders and nursing organizations have voiced strong opposition, arguing it undermines local accountability and community-specific health responses.\n\nThe legislative debate highlights ongoing friction between provincial oversight ambitions and municipal autonomy across Ontario communities.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/08/3fd13f72756f16a20576510dba608dfaae2cf904ca8b1d452267407c736820a2.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "headline": "Ontario debt surges past $500B as spending plan fuels borrowing: AG",
+      "summary": "Ontario’s fresh financial outlook shows provincial debt has surged past $500 billion following a massive $210-billion spending plan, drawing warnings of a potential credit rating downgrade.",
+      "whyItMatters": "Heavy public borrowing and potential credit downgrades can influence provincial fiscal health, municipal tax burdens, and broader economic stability across Southern Ontario.",
+      "explainMore": "The fresh outlook on the province's debt comes after the Ford government received a public warning that it could face a credit rating downgrade if it doesn't change course.\n\nThe Auditor General's report highlights that the province's $210-billion spending plan has fueled substantial borrowing, raising questions about long-term fiscal management and future infrastructure investments.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/11/6a2dc3cbe21db4d917bf8632bcbb48a1d78265950d2906c1af5c0db37ab5ac41_7fed37.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12172352/municipal-group-nurses-push-back-on-ford-local-health-board-takeover-bill/"
+      "sourceUrl": "https://globalnews.ca/news/12173450/ontario-debt-surges-past-500b-as-210b-spending-plan-fuels-borrowing-ag/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.02%",
+        "value": "▲ 0.24%",
         "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▲ 0.46%",
+        "value": "▲ 0.84%",
         "positive": true
       },
       {
         "name": "Oil",
-        "value": "▼ 1.52%",
-        "positive": false
+        "value": "▲ 4.42%",
+        "positive": true
       },
       {
         "name": "CAD / USD",
-        "value": "0.7007",
+        "value": "0.7017",
         "positive": null
       }
     ],
-    "insight": "Real GDP rose 0.5% in the third quarter led by domestic investment and household spending, while oil softened to $137.77 and the loonie held near 0.7007 USD."
+    "insight": "Equities are broadly positive this morning, with the S&P 500 up 0.84% and the TSX edging up 0.24%. Crude oil saw a notable jump of 4.42% to $143.55, while the Canadian dollar sits at 0.7017 against the greenback."
   },
   "yourMoney": {
-    "headline": "Real GDP Rises 0.5% in Third Quarter on Stronger Domestic Demand",
-    "summary": "Statistics Canada reported that real gross domestic product rose 0.5% in the third quarter, supported by higher final domestic demand, non-residential and residential structural investments, and household spending.",
-    "whyItMatters": "For a 5-year variable mortgage holder and long-term investor, broader economic momentum and GDP growth indicators help contextualize upcoming monetary policy adjustments under the Bank of Canada's framework.",
-    "source": "Statistics Canada - Economic Accounts",
-    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261130/dq261130a-eng.htm"
+    "headline": "Bank of Canada sets stage with monetary policy framework and Governor's Challenge finalists",
+    "summary": "The Bank of Canada announced the five finalist teams for its twelfth annual Governor’s Challenge while continuing to prepare its upcoming monetary policy frameworks.",
+    "whyItMatters": "As a 5-year variable rate mortgage holder, keeping a close eye on central bank initiatives and economic evaluations helps you anticipate interest rate trajectories.",
+    "source": "Bank of Canada",
+    "sourceUrl": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/"
   },
   "manufacturing": {
-    "headline": "FedDev Ontario Invests $52 Million to Scale and Commercialize Regional Businesses",
-    "summary": "Minister Evan Solomon announced nearly $52 million in federal funding for 25 businesses and organizations in Ottawa and surrounding areas to scale, commercialize, and strengthen economic resilience.",
-    "whyItMatters": "Targeted federal capital injections into industrial scaling and commercialization directly support high-growth manufacturing supply chains and technological capacity across Ontario.",
-    "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/government-of-canada-invests-nearly-52-million-to-support-businesses-organizations-ottawa-surrounding-area.html",
-    "engineeringHeadline": "Federal Productivity Funding Targets Prairie Industrial Scale-Up",
-    "engineeringSummary": "PrairiesCan announced funding through the Business Scale-up and Productivity program supporting high-growth enterprises—including pipeline inspection and specialized manufacturing firms—to improve operational efficiency, output quality, and market reach."
+    "headline": "Seaspan expands Ontario footprint with Shipyards acquisition",
+    "summary": "B.C.-based Seaspan Shipyards has acquired Ontario Shipyards, expanding its operational footprint within the province.",
+    "whyItMatters": "Major marine and heavy industrial consolidation in Ontario creates new supply chain networks and subcontracting opportunities for regional mechanical and manufacturing operations.",
+    "source": "Global News - Hamilton",
+    "sourceUrl": "https://globalnews.ca/news/12173827/seaspan-acquires-ontario-shipyards/",
+    "engineeringHeadline": "Federal funding boosts regional business productivity and research insights",
+    "engineeringSummary": "Federal economic agencies continue rolling out targeted support across Ontario and Western Canada to help high-growth industrial and technological enterprises scale, commercialize, and improve operational productivity."
   },
   "world": {
-    "headline": "Canada-Led Global Defence Bank Charter Signed With Founder Rosters Open Through January 2027",
-    "summary": "International partners have signed the charter for a Canada-led global defence bank, with additional states given until the end of January 2027 to join foundational rosters.",
-    "whyItMatters": "Signals shifts in international defense financing, industrial procurement pipelines, and strategic trade frameworks among allied nations.",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12171678/global-defence-bank-charter-signed/"
+    "headline": "Warren Buffett, legendary investor, dead at 96",
+    "summary": "Berkshire Hathaway announced that legendary long-term investor Warren Buffett has passed away peacefully at age 96.",
+    "whyItMatters": "Buffett's disciplined, value-oriented investment philosophy has long served as a foundational blueprint for long-term equity investors globally.",
+    "source": "Global News - National",
+    "sourceUrl": "https://globalnews.ca/news/12174487/warren-buffett-death/"
   },
   "lookingAhead": [
     {
-      "label": "January 2027",
-      "text": "Deadline for additional states to join the founder roster of the Canada-led global defence bank charter."
+      "label": "This Week",
+      "text": "Monitor ongoing parliamentary discussions regarding proposed amendments to Canada's digital safety legislation."
     },
     {
       "label": "Ongoing",
-      "text": "Monitor Ontario legislative developments regarding data centre electricity rates and provincial industrial power surcharges."
+      "text": "Keep track of municipal budget developments and public service reviews across regional jurisdictions in Ontario."
     }
   ]
 }
