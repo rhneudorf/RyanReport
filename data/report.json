@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "morningSnapshot": {
-    "headline": "Stelco recalls Hamilton workers as demand rises; Ontario debt surpasses $500B",
-    "summary": "Good morning Ryan. In regional industrial news, Stelco has recalled laid-back workers to its Hamilton plant following an uptick in customer demand. Meanwhile, the Ontario Auditor General revealed provincial debt has climbed past $500 billion amid heavy borrowing."
+    "headline": "Ontario Financial Scrutiny Mounts as Markets React to Global Shifts",
+    "summary": "Good morning, Ryan. Today's briefing covers fresh federal warnings on Ontario's fiscal trajectory, regulatory actions affecting industrial supply chains, and market updates as the TSX posts gains."
   },
   "topStory": {
     "category": "Local",
-    "location": "Hamilton, Ontario",
-    "headline": "Stelco’s laid-off workers are back on the job, Joly says",
-    "summary": "Stelco announced it is recalling workers to its plant in Hamilton, Ontario, crediting increased customer demand for the move.",
-    "whyItMatters": "As an operator in the Ontario hydraulic cylinder manufacturing sector, local steel demand and active regional mills directly impact your supply chain, material costs, and downstream industrial activity across the Golden Horseshoe.",
-    "explainMore": "Last month, Stelco announced it would be recalling workers to its plant in Hamilton, Ontario. Federal officials noted the move is a direct result of increased customer demand.\n\nThis localized increase in domestic steel production points to steady industrial momentum in the Hamilton and Niagara region, serving as a positive indicator for local manufacturing output as we close out the year.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/Stelco-workers-back-Joly.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "location": "Toronto / Ontario",
+    "headline": "Ottawa should be ‘concerned’ about Ontario’s financial future: federal watchdog",
+    "summary": "The federal watchdog warns that Ottawa should be concerned about Ontario's financial future as Premier Doug Ford acknowledges the province needs to get its fiscal house in order.",
+    "whyItMatters": "As a Beamsville homeowner and industry professional in Ontario, provincial fiscal health, debt management, and regulatory oversight directly impact local municipal conditions, infrastructure investments, and regional economic stability.",
+    "explainMore": "The PBO's warning underscores mounting financial pressures at the provincial level. Premier Doug Ford noted ahead of the report that debt is a constant concern and that the province needs to get its fiscal house in order.\n\nSimultaneously, the Ontario auditor general announced plans to probe a secret SpaceX settlement regarding a cancelled Starlink contract, highlighting ongoing scrutiny over provincial spending and contract management.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/10/88aa92c015f43a9c7eba2316d32da84ec77e41c30796e01692f153b9eb420cf9_4daa43.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Hamilton",
-    "sourceUrl": "https://globalnews.ca/news/12173475/stelco-workers-back-joly/"
+    "sourceUrl": "https://globalnews.ca/news/12175699/ontario-finances-pbo/"
   },
   "stories": [
     {
-      "category": "Local",
-      "headline": "Ontario debt surges past $500B as spending plan fuels borrowing: AG",
-      "summary": "Ontario’s fresh financial outlook shows provincial debt has surged past $500 billion following a massive $210-billion spending plan, drawing warnings of a potential credit rating downgrade.",
-      "whyItMatters": "Heavy public borrowing and potential credit downgrades can influence provincial fiscal health, municipal tax burdens, and broader economic stability across Southern Ontario.",
-      "explainMore": "The fresh outlook on the province's debt comes after the Ford government received a public warning that it could face a credit rating downgrade if it doesn't change course.\n\nThe Auditor General's report highlights that the province's $210-billion spending plan has fueled substantial borrowing, raising questions about long-term fiscal management and future infrastructure investments.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/11/6a2dc3cbe21db4d917bf8632bcbb48a1d78265950d2906c1af5c0db37ab5ac41_7fed37.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12173450/ontario-debt-surges-past-500b-as-210b-spending-plan-fuels-borrowing-ag/"
+      "category": "Manufacturing & Trade",
+      "headline": "Competition Bureau seeks to block Cintas' proposed acquisition of UniFirst",
+      "summary": "The Competition Bureau has taken legal steps to block Cintas' proposed acquisition of UniFirst, citing market competition concerns.",
+      "whyItMatters": "Industrial and commercial service providers play an essential role in manufacturing facility operations, uniforms, and plant safety equipment supply chains across Ontario.",
+      "explainMore": "The regulatory challenge by the Competition Bureau highlights heightened scrutiny over corporate consolidation within industrial support services.\n\nFor manufacturing operations relying on competitive third-party vendor landscapes, maintaining a diversified market of service providers is vital for cost control and operational continuity.",
+      "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80",
+      "source": "Canada.ca - Business & Industry",
+      "sourceUrl": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-seeks-to-block-cintas-proposed-acquisition-of-unifirst.html"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.24%",
+        "value": "▲ 1.18%",
         "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▲ 0.84%",
-        "positive": true
+        "value": "▼ 0.03%",
+        "positive": false
       },
       {
         "name": "Oil",
-        "value": "▲ 4.42%",
+        "value": "▲ 1.33%",
         "positive": true
       },
       {
         "name": "CAD / USD",
-        "value": "0.7017",
+        "value": "0.7011",
         "positive": null
       }
     ],
-    "insight": "Equities are broadly positive this morning, with the S&P 500 up 0.84% and the TSX edging up 0.24%. Crude oil saw a notable jump of 4.42% to $143.55, while the Canadian dollar sits at 0.7017 against the greenback."
+    "insight": "The TSX gained 1.18% to 52.95 while oil prices rose 1.33% to $145.46. The Canadian dollar held at 0.7011 against the US greenback, providing a steady baseline for cross-border industrial inputs."
   },
   "yourMoney": {
-    "headline": "Bank of Canada sets stage with monetary policy framework and Governor's Challenge finalists",
-    "summary": "The Bank of Canada announced the five finalist teams for its twelfth annual Governor’s Challenge while continuing to prepare its upcoming monetary policy frameworks.",
-    "whyItMatters": "As a 5-year variable rate mortgage holder, keeping a close eye on central bank initiatives and economic evaluations helps you anticipate interest rate trajectories.",
-    "source": "Bank of Canada",
-    "sourceUrl": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/"
+    "headline": "StatCan Reports Mixed Grocery Prices as Diesel Costs Ripple Through Wallets",
+    "summary": "Statistics Canada reports that while some chicken and beef prices fell in October, vegan options rose as high diesel prices rippled through consumer supply chains.",
+    "whyItMatters": "Inflation trends and transportation fuel costs continue to influence household expenditures, which is a critical factor for managing your 5-year variable mortgage and long-term investment strategy.",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12175779/grocery-prices-october-2026/"
   },
   "manufacturing": {
-    "headline": "Seaspan expands Ontario footprint with Shipyards acquisition",
-    "summary": "B.C.-based Seaspan Shipyards has acquired Ontario Shipyards, expanding its operational footprint within the province.",
-    "whyItMatters": "Major marine and heavy industrial consolidation in Ontario creates new supply chain networks and subcontracting opportunities for regional mechanical and manufacturing operations.",
-    "source": "Global News - Hamilton",
-    "sourceUrl": "https://globalnews.ca/news/12173827/seaspan-acquires-ontario-shipyards/",
-    "engineeringHeadline": "Federal funding boosts regional business productivity and research insights",
-    "engineeringSummary": "Federal economic agencies continue rolling out targeted support across Ontario and Western Canada to help high-growth industrial and technological enterprises scale, commercialize, and improve operational productivity."
+    "headline": "Competition Bureau Intervenes in Industrial Service Sector",
+    "summary": "Federal regulators move to block Cintas' acquisition of UniFirst to protect competitive market conditions for business services.",
+    "whyItMatters": "Maintains competitive vendor pricing and service availability for Ontario industrial facilities.",
+    "source": "Canada.ca - Business & Industry",
+    "sourceUrl": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-seeks-to-block-cintas-proposed-acquisition-of-unifirst.html",
+    "engineeringHeadline": "Manitoba Data Centre Expansion Highlights Industrial Power and Tech Scale-Up",
+    "engineeringSummary": "Bell Canada confirmed its Rosser, Manitoba data centre is planned, approved, and scaling up capacity toward 14 megawatts, showcasing rapid infrastructure growth in data and automated processing facilities."
   },
   "world": {
-    "headline": "Warren Buffett, legendary investor, dead at 96",
-    "summary": "Berkshire Hathaway announced that legendary long-term investor Warren Buffett has passed away peacefully at age 96.",
-    "whyItMatters": "Buffett's disciplined, value-oriented investment philosophy has long served as a foundational blueprint for long-term equity investors globally.",
-    "source": "Global News - National",
-    "sourceUrl": "https://globalnews.ca/news/12174487/warren-buffett-death/"
+    "headline": "U.K. Urges Dual Bank Accounts Amid Cyberattack and AI Disruption Risks",
+    "summary": "Following cyberattacks utilizing AI tools against government departments, U.K. authorities are urging citizens to maintain two bank accounts to guard against potential digital disruptions.",
+    "whyItMatters": "Demonstrates the escalating cybersecurity risks and operational vulnerabilities associated with advanced artificial intelligence tools in financial systems globally.",
+    "source": "Global News - World",
+    "sourceUrl": "https://globalnews.ca/news/12175647/uk-bank-cybersecurity/"
   },
   "lookingAhead": [
     {
-      "label": "This Week",
-      "text": "Monitor ongoing parliamentary discussions regarding proposed amendments to Canada's digital safety legislation."
+      "label": "December 31",
+      "text": "Construction deadline looms for Ontario child-care operators under updated Ministry of Education funding guidelines."
     },
     {
-      "label": "Ongoing",
-      "text": "Keep track of municipal budget developments and public service reviews across regional jurisdictions in Ontario."
+      "label": "This Week",
+      "text": "Ontario auditor general continues probes into provincial broadband reviews and confidential settlements."
     }
   ]
 }
