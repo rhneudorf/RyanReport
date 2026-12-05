@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "morningSnapshot": {
-    "headline": "Ontario Financial Scrutiny Mounts as Markets React to Global Shifts",
-    "summary": "Good morning, Ryan. Today's briefing covers fresh federal warnings on Ontario's fiscal trajectory, regulatory actions affecting industrial supply chains, and market updates as the TSX posts gains."
+    "headline": "Morning Briefing: Trade Pressures, Counter-Tariffs, and Economic Realities for Ontario",
+    "summary": "Good morning, Ryan. Today's report covers municipal counter-tariff friction impacting industrial transit, new federal manufacturing investments in Quebec and Ontario, and key economic productivity shifts."
   },
   "topStory": {
-    "category": "Local",
-    "location": "Toronto / Ontario",
-    "headline": "Ottawa should be ‘concerned’ about Ontario’s financial future: federal watchdog",
-    "summary": "The federal watchdog warns that Ottawa should be concerned about Ontario's financial future as Premier Doug Ford acknowledges the province needs to get its fiscal house in order.",
-    "whyItMatters": "As a Beamsville homeowner and industry professional in Ontario, provincial fiscal health, debt management, and regulatory oversight directly impact local municipal conditions, infrastructure investments, and regional economic stability.",
-    "explainMore": "The PBO's warning underscores mounting financial pressures at the provincial level. Premier Doug Ford noted ahead of the report that debt is a constant concern and that the province needs to get its fiscal house in order.\n\nSimultaneously, the Ontario auditor general announced plans to probe a secret SpaceX settlement regarding a cancelled Starlink contract, highlighting ongoing scrutiny over provincial spending and contract management.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/10/88aa92c015f43a9c7eba2316d32da84ec77e41c30796e01692f153b9eb420cf9_4daa43.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "source": "Global News - Hamilton",
-    "sourceUrl": "https://globalnews.ca/news/12175699/ontario-finances-pbo/"
+    "category": "Canada",
+    "location": "Canada / United States",
+    "headline": "Calgary calls for exemptions from Canadian counter-tariffs amid cost concerns",
+    "summary": "Calgary Transit is delaying the shipment of 28 new light rail vehicles from the United States due to $49 million in Canadian counter-tariff costs, highlighting growing friction over trade policies.",
+    "whyItMatters": "As an Ontario manufacturing professional working in industrial supply chains, trade friction and counter-tariffs directly affect equipment sourcing, cross-border logistics, and component costs.",
+    "explainMore": "The financial strain of counter-tariffs is forcing municipal operators to rethink major capital equipment rollouts, as seen with Calgary's delayed light rail transit vehicles.\n\nThese trade barriers introduce substantial overhead for cross-border capital goods, rippling outward into domestic procurement strategies.\n\nIndustrial stakeholders across Canada are increasingly vocal about the need for targeted exemptions to protect vital infrastructure and manufacturing supply chains from escalating expenses.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/transit-tariff00000001.png?w=720&h=480&crop=1",
+    "source": "Global News - Canada",
+    "sourceUrl": "https://globalnews.ca/news/12179487/calgary-counter-tariff-exemption-request/"
   },
   "stories": [
     {
-      "category": "Manufacturing & Trade",
-      "headline": "Competition Bureau seeks to block Cintas' proposed acquisition of UniFirst",
-      "summary": "The Competition Bureau has taken legal steps to block Cintas' proposed acquisition of UniFirst, citing market competition concerns.",
-      "whyItMatters": "Industrial and commercial service providers play an essential role in manufacturing facility operations, uniforms, and plant safety equipment supply chains across Ontario.",
-      "explainMore": "The regulatory challenge by the Competition Bureau highlights heightened scrutiny over corporate consolidation within industrial support services.\n\nFor manufacturing operations relying on competitive third-party vendor landscapes, maintaining a diversified market of service providers is vital for cost control and operational continuity.",
-      "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80",
-      "source": "Canada.ca - Business & Industry",
-      "sourceUrl": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-seeks-to-block-cintas-proposed-acquisition-of-unifirst.html"
+      "category": "Canada",
+      "headline": "Carney chosen for prestigious prize for advancing European unity",
+      "summary": "The board of directors labelled Carney a “transatlantic European” stating Canada and the European Union are closer today than they ever have been.",
+      "whyItMatters": "Strengthened ties with European markets offer alternative economic corridors for Canadian trade and industrial partnerships.",
+      "explainMore": "The recognition highlights a concerted diplomatic push toward closer integration between Canadian and European institutional frameworks.\n\nFor industrial sectors seeking diversified export markets outside of North America, closer EU ties could unlock future collaborative opportunities in technology and manufacturing standards.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-EU-e1796492563927.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Canada",
+      "sourceUrl": "https://globalnews.ca/news/12180563/carney-2027-charlemange-prize/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 1.18%",
+        "value": "▲ 0.04%",
         "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▼ 0.03%",
+        "value": "▼ 1.50%",
         "positive": false
       },
       {
         "name": "Oil",
-        "value": "▲ 1.33%",
-        "positive": true
+        "value": "▼ 1.14%",
+        "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.7011",
+        "value": "0.7026",
         "positive": null
       }
     ],
-    "insight": "The TSX gained 1.18% to 52.95 while oil prices rose 1.33% to $145.46. The Canadian dollar held at 0.7011 against the US greenback, providing a steady baseline for cross-border industrial inputs."
+    "insight": "The TSX holds steady with a minor gain of 0.04% to 52.96, while the S&P 500 pulls back 1.50%. Oil prices soften to $138.58 per barrel, and the Canadian dollar trades at 0.7026 against the U.S. greenback."
   },
   "yourMoney": {
-    "headline": "StatCan Reports Mixed Grocery Prices as Diesel Costs Ripple Through Wallets",
-    "summary": "Statistics Canada reports that while some chicken and beef prices fell in October, vegan options rose as high diesel prices rippled through consumer supply chains.",
-    "whyItMatters": "Inflation trends and transportation fuel costs continue to influence household expenditures, which is a critical factor for managing your 5-year variable mortgage and long-term investment strategy.",
+    "headline": "Canadian family of 4 could pay $600 more for groceries in 2027: report",
+    "summary": "Canada’s Food Price Report for 2027 predicts that an average family of four will spend $17,826 on groceries next year, an increase of $602.83.",
+    "whyItMatters": "Persistent food inflation puts ongoing pressure on household budgets for Beamsville homeowners managing variable-rate mortgages.",
     "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12175779/grocery-prices-october-2026/"
+    "sourceUrl": "https://globalnews.ca/news/12177015/food-prices-2027/"
   },
   "manufacturing": {
-    "headline": "Competition Bureau Intervenes in Industrial Service Sector",
-    "summary": "Federal regulators move to block Cintas' acquisition of UniFirst to protect competitive market conditions for business services.",
-    "whyItMatters": "Maintains competitive vendor pricing and service availability for Ontario industrial facilities.",
+    "headline": "FedDev Ontario invests $23M across Peel Region to modernize manufacturing operations",
+    "summary": "Fifteen businesses and organizations in Peel Region received a combined investment of over $23 million to modernize operations, strengthen supply chain resilience, and accelerate growth.",
+    "whyItMatters": "Regional funding initiatives directly support Ontario's industrial base, enhancing technological adoption and supply chain competitiveness for local manufacturers.",
     "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-seeks-to-block-cintas-proposed-acquisition-of-unifirst.html",
-    "engineeringHeadline": "Manitoba Data Centre Expansion Highlights Industrial Power and Tech Scale-Up",
-    "engineeringSummary": "Bell Canada confirmed its Rosser, Manitoba data centre is planned, approved, and scaling up capacity toward 14 megawatts, showcasing rapid infrastructure growth in data and automated processing facilities."
+    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+    "engineeringHeadline": "Labour Productivity Decreases Across Canadian Businesses in Q3",
+    "engineeringSummary": "Statistics Canada reported that labour productivity for Canadian businesses decreased 0.6% in the third quarter as hours worked (+1.2%) outpaced real value added growth (+0.6%), highlighting ongoing efficiency challenges in the industrial sector."
   },
   "world": {
-    "headline": "U.K. Urges Dual Bank Accounts Amid Cyberattack and AI Disruption Risks",
-    "summary": "Following cyberattacks utilizing AI tools against government departments, U.K. authorities are urging citizens to maintain two bank accounts to guard against potential digital disruptions.",
-    "whyItMatters": "Demonstrates the escalating cybersecurity risks and operational vulnerabilities associated with advanced artificial intelligence tools in financial systems globally.",
+    "headline": "Five killed after blast in Russia’s main nuclear research centre",
+    "summary": "A blast at Russia's main nuclear research center in the secretive city of Sarov killed five people, though authorities confirmed that no radiation was released.",
+    "whyItMatters": "Major industrial accidents in critical foreign research facilities highlight ongoing safety and operational risks within heavy state-run technical sectors.",
     "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12175647/uk-bank-cybersecurity/"
+    "sourceUrl": "https://globalnews.ca/news/12178880/russia-nuclear-centre-blast/"
   },
   "lookingAhead": [
     {
-      "label": "December 31",
-      "text": "Construction deadline looms for Ontario child-care operators under updated Ministry of Education funding guidelines."
+      "label": "This Week",
+      "text": "Monitor ongoing parliamentary and municipal developments regarding cross-border counter-tariff exemptions and industrial supply chain adjustments."
     },
     {
-      "label": "This Week",
-      "text": "Ontario auditor general continues probes into provincial broadband reviews and confidential settlements."
+      "label": "Upcoming",
+      "text": "Keep an eye on regional manufacturing updates across Southern Ontario as businesses leverage federal modernization grants."
     }
   ]
 }
