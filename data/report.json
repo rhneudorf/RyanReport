@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "morningSnapshot": {
-    "headline": "Morning Briefing: Trade Pressures, Counter-Tariffs, and Economic Realities for Ontario",
-    "summary": "Good morning, Ryan. Today's report covers municipal counter-tariff friction impacting industrial transit, new federal manufacturing investments in Quebec and Ontario, and key economic productivity shifts."
+    "headline": "The Ryan Report: Regional Security and Industrial Resilience",
+    "summary": "Good morning, Ryan. Today's edition covers critical international security developments impacting Canadian mining operations, regional economic modernization efforts across Ontario and Quebec, and key productivity data affecting the broader economic landscape."
   },
   "topStory": {
     "category": "Canada",
-    "location": "Canada / United States",
-    "headline": "Calgary calls for exemptions from Canadian counter-tariffs amid cost concerns",
-    "summary": "Calgary Transit is delaying the shipment of 28 new light rail vehicles from the United States due to $49 million in Canadian counter-tariff costs, highlighting growing friction over trade policies.",
-    "whyItMatters": "As an Ontario manufacturing professional working in industrial supply chains, trade friction and counter-tariffs directly affect equipment sourcing, cross-border logistics, and component costs.",
-    "explainMore": "The financial strain of counter-tariffs is forcing municipal operators to rethink major capital equipment rollouts, as seen with Calgary's delayed light rail transit vehicles.\n\nThese trade barriers introduce substantial overhead for cross-border capital goods, rippling outward into domestic procurement strategies.\n\nIndustrial stakeholders across Canada are increasingly vocal about the need for targeted exemptions to protect vital infrastructure and manufacturing supply chains from escalating expenses.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/transit-tariff00000001.png?w=720&h=480&crop=1",
+    "location": "Pakistan / Balochistan",
+    "headline": "5 killed, hostages taken at Canadian company gold mine in Pakistan, officials say",
+    "summary": "Security forces in Balochistan's Chagai district rescued 950 people, including foreign nationals, and cleared much of a camp following an attack at a Canadian-backed mine. Canadian mining company Barrick suspended all operations at the site.",
+    "whyItMatters": "As an investor focused on long-term horizons, disruptions to major international assets held by Canadian firms carry direct implications for global supply stability and corporate valuations.",
+    "explainMore": "The incident unfolded in the Chagai district of Balochistan, where provincial official Sarfraz Bugti confirmed that 950 individuals, including foreign nationals, were rescued and the camp was largely cleared by security forces following an attack.\n\nIn response to the security situation, Canadian mining company Barrick announced the immediate suspension of all operations at the site. The corporation has not provided a timeline for when work might resume.\n\nSeparately, Pakistan accused an Indian spy agency of planning an attack at the Canadian-backed mine, adding significant geopolitical tension to an already volatile operational environment for Canadian enterprises operating abroad.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/Pakistan.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12179487/calgary-counter-tariff-exemption-request/"
+    "sourceUrl": "https://globalnews.ca/news/12180497/pakistan-hostage-taking-canadian-mine/"
   },
   "stories": [
     {
-      "category": "Canada",
-      "headline": "Carney chosen for prestigious prize for advancing European unity",
-      "summary": "The board of directors labelled Carney a “transatlantic European” stating Canada and the European Union are closer today than they ever have been.",
-      "whyItMatters": "Strengthened ties with European markets offer alternative economic corridors for Canadian trade and industrial partnerships.",
-      "explainMore": "The recognition highlights a concerted diplomatic push toward closer integration between Canadian and European institutional frameworks.\n\nFor industrial sectors seeking diversified export markets outside of North America, closer EU ties could unlock future collaborative opportunities in technology and manufacturing standards.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Carney-EU-e1796492563927.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12180563/carney-2027-charlemange-prize/"
+      "category": "Local",
+      "headline": "Canadian man found dead in Latvia canal after days missing: state police",
+      "summary": "An Ontario resident on a work trip in Latvia, Benjamin Joseph Kapron, was found dead in a canal following a multi-day search by state police.",
+      "whyItMatters": "Highlights international safety considerations for Ontario professionals traveling abroad for work assignments.",
+      "explainMore": "State police in Latvia confirmed the recovery of Benjamin Joseph Kapron from a canal after he was reported missing. Updates regarding the search had been shared via an Instagram page dedicated to locating the Ontario resident, who was visiting the country on a work trip.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/missing-canada-man.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Hamilton",
+      "sourceUrl": "https://globalnews.ca/news/12181184/missing-ontario-canada-man-latvia-found-dead/"
     }
   ],
   "markets": {
@@ -46,43 +46,43 @@
       },
       {
         "name": "CAD / USD",
-        "value": "0.7026",
+        "value": "0.7027",
         "positive": null
       }
     ],
-    "insight": "The TSX holds steady with a minor gain of 0.04% to 52.96, while the S&P 500 pulls back 1.50%. Oil prices soften to $138.58 per barrel, and the Canadian dollar trades at 0.7026 against the U.S. greenback."
+    "insight": "Markets show cautious movement with the TSX holding near flat at 52.96 while the S&P 500 pulls back 1.50%. Oil prices softened to 138.58 USD, and the Canadian dollar is holding at 0.7027 against the greenback."
   },
   "yourMoney": {
-    "headline": "Canadian family of 4 could pay $600 more for groceries in 2027: report",
-    "summary": "Canada’s Food Price Report for 2027 predicts that an average family of four will spend $17,826 on groceries next year, an increase of $602.83.",
-    "whyItMatters": "Persistent food inflation puts ongoing pressure on household budgets for Beamsville homeowners managing variable-rate mortgages.",
-    "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12177015/food-prices-2027/"
+    "headline": "Canadian business labour productivity decreases 0.6% in third quarter",
+    "summary": "Statistics Canada reports that the labour productivity of Canadian businesses dipped in Q3 as hours worked outpaced real value-added growth.",
+    "whyItMatters": "For a long-term investor monitoring macroeconomic indicators, productivity trends provide essential insight into broader inflationary pressures and economic momentum relevant to variable-rate mortgage holders.",
+    "source": "Statistics Canada - Economic Accounts",
+    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-eng.htm"
   },
   "manufacturing": {
-    "headline": "FedDev Ontario invests $23M across Peel Region to modernize manufacturing operations",
-    "summary": "Fifteen businesses and organizations in Peel Region received a combined investment of over $23 million to modernize operations, strengthen supply chain resilience, and accelerate growth.",
-    "whyItMatters": "Regional funding initiatives directly support Ontario's industrial base, enhancing technological adoption and supply chain competitiveness for local manufacturers.",
+    "headline": "FedDev Ontario and Federal Investments Target Heavy Manufacturing Modernization",
+    "summary": "Recent federal funding injections across Peel Region and Quebec aim to strengthen supply chain resilience, modernize production lines, and support heavy-duty truck manufacturing.",
+    "whyItMatters": "Directly impacts the broader Ontario and Canadian industrial ecosystem, supply chains, and automation investments relevant to manufacturing and hydraulic engineering sectors.",
     "source": "Canada.ca - Business & Industry",
     "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
-    "engineeringHeadline": "Labour Productivity Decreases Across Canadian Businesses in Q3",
-    "engineeringSummary": "Statistics Canada reported that labour productivity for Canadian businesses decreased 0.6% in the third quarter as hours worked (+1.2%) outpaced real value added growth (+0.6%), highlighting ongoing efficiency challenges in the industrial sector."
+    "engineeringHeadline": "Federal Support Bolsters Advanced Production Lines and Industrial Automation",
+    "engineeringSummary": "Initiatives such as PACCAR's heavy-duty truck manufacturing modernization in Quebec and multi-million dollar investments for Peel Region SMEs emphasize upgrading operational capabilities, automation readiness, and supply chain robustness in advanced manufacturing."
   },
   "world": {
-    "headline": "Five killed after blast in Russia’s main nuclear research centre",
-    "summary": "A blast at Russia's main nuclear research center in the secretive city of Sarov killed five people, though authorities confirmed that no radiation was released.",
-    "whyItMatters": "Major industrial accidents in critical foreign research facilities highlight ongoing safety and operational risks within heavy state-run technical sectors.",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12178880/russia-nuclear-centre-blast/"
+    "headline": "Carney recognized with Charlemagne Prize for advancing European unity",
+    "summary": "The board of directors of the Charlemagne Prize has selected Carney for the 2027 award, highlighting closer-than-ever ties between Canada and the European Union.",
+    "whyItMatters": "Signals strengthening transatlantic trade and diplomatic alignments amidst a global economic landscape shaped by protectionism and geopolitical competition.",
+    "source": "Global News - Canada",
+    "sourceUrl": "https://globalnews.ca/news/12180563/carney-2027-charlemange-prize/"
   },
   "lookingAhead": [
     {
-      "label": "This Week",
-      "text": "Monitor ongoing parliamentary and municipal developments regarding cross-border counter-tariff exemptions and industrial supply chain adjustments."
+      "label": "Today",
+      "text": "Six byelections are being decided across Ontario, including the closely watched rural-urban riding of Brantford—Brant South southwest of Hamilton."
     },
     {
-      "label": "Upcoming",
-      "text": "Keep an eye on regional manufacturing updates across Southern Ontario as businesses leverage federal modernization grants."
+      "label": "This Week",
+      "text": "Monitor ongoing developments surrounding Canadian mining operations in Pakistan and bilateral trade discussions as international relations evolve."
     }
   ]
 }
