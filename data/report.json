@@ -1,88 +1,98 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "morningSnapshot": {
-    "headline": "The Ryan Report: Regional Security and Industrial Resilience",
-    "summary": "Good morning, Ryan. Today's edition covers critical international security developments impacting Canadian mining operations, regional economic modernization efforts across Ontario and Quebec, and key productivity data affecting the broader economic landscape."
+    "headline": "The Ryan Report: Markets retreat as regional weather alerts and trade policy developments take focus",
+    "summary": "Good morning, Ryan. Southern Ontario faces strong westerly wind gusts while markets pull back. On the economic front, Canadian business labour productivity dipped in Q3 as hours worked outpaced real value added."
   },
   "topStory": {
-    "category": "Canada",
-    "location": "Pakistan / Balochistan",
-    "headline": "5 killed, hostages taken at Canadian company gold mine in Pakistan, officials say",
-    "summary": "Security forces in Balochistan's Chagai district rescued 950 people, including foreign nationals, and cleared much of a camp following an attack at a Canadian-backed mine. Canadian mining company Barrick suspended all operations at the site.",
-    "whyItMatters": "As an investor focused on long-term horizons, disruptions to major international assets held by Canadian firms carry direct implications for global supply stability and corporate valuations.",
-    "explainMore": "The incident unfolded in the Chagai district of Balochistan, where provincial official Sarfraz Bugti confirmed that 950 individuals, including foreign nationals, were rescued and the camp was largely cleared by security forces following an attack.\n\nIn response to the security situation, Canadian mining company Barrick announced the immediate suspension of all operations at the site. The corporation has not provided a timeline for when work might resume.\n\nSeparately, Pakistan accused an Indian spy agency of planning an attack at the Canadian-backed mine, adding significant geopolitical tension to an already volatile operational environment for Canadian enterprises operating abroad.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/Pakistan.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12180497/pakistan-hostage-taking-canadian-mine/"
+    "category": "Local",
+    "location": "Southern Ontario",
+    "headline": "‘Secure loose objects’: Strong winds put much of southern Ontario under alert",
+    "summary": "Environment Canada issued wind warnings across southern Ontario, highlighting strong westerly wind gusts up to 70 to 80 km/h through the afternoon before easing in the evening.",
+    "whyItMatters": "Severe weather alerts across the Niagara Region and surrounding areas demand attention to facility and site security, especially for industrial and manufacturing locations operating across the corridor.",
+    "explainMore": "The federal weather agency warned residents and operators to secure loose objects as strong westerly gusts swept through the region.\n\nFor facilities across the Niagara and Hamilton areas, sudden high-wind events require vigilance around loading docks, outdoor storage, and perimeter infrastructure.\n\nThe alert serves as a timely reminder of local weather volatility impacting regional logistics and facility safety.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP175004371.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "source": "Global News - Hamilton",
+    "sourceUrl": "https://globalnews.ca/news/12181722/environement-canada-wind-warning/"
   },
   "stories": [
     {
+      "category": "Canada",
+      "headline": "Feds urged to ‘guardrails’ for Chinese vehicles by auto dealers group",
+      "summary": "The auto dealers group is pressing the federal government to adopt guardrails following an earlier deal allowing up to 49,000 Chinese electric vehicles per year at a 6.1 per cent tariff.",
+      "whyItMatters": "Directly impacts Canadian automotive policy, manufacturing competitiveness, and broader trade rules involving foreign EV imports.",
+      "explainMore": "The federal government previously struck a deal permitting the import of up to 49,000 Chinese electric vehicles annually under a 6.1 per cent tariff.\n\nNow, industry representatives are urging Ottawa to implement stronger guardrails to protect domestic manufacturing interests.\n\nThis evolving trade landscape remains critical for anyone tracking the health of Canada's industrial and automotive sectors.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/95d6596c621ec1be37f45eafa23b0d93fbd11d1123cdb5bdf33fee255b952efb.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Canada",
+      "sourceUrl": "https://globalnews.ca/news/12182761/chinese-vehicle-guardrails-needed-canada-auto-dealers/"
+    },
+    {
       "category": "Local",
-      "headline": "Canadian man found dead in Latvia canal after days missing: state police",
-      "summary": "An Ontario resident on a work trip in Latvia, Benjamin Joseph Kapron, was found dead in a canal following a multi-day search by state police.",
-      "whyItMatters": "Highlights international safety considerations for Ontario professionals traveling abroad for work assignments.",
-      "explainMore": "State police in Latvia confirmed the recovery of Benjamin Joseph Kapron from a canal after he was reported missing. Updates regarding the search had been shared via an Instagram page dedicated to locating the Ontario resident, who was visiting the country on a work trip.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/missing-canada-man.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "headline": "‘Wrong side of history’: Ford government pushes back on data centre moratoriums",
+      "summary": "As the Ford government rolls out its data centre strategy, Toronto and Hamilton city councils introduced motions to secure more local oversight over energy-incentive server warehouses.",
+      "whyItMatters": "Highlights municipal clashes over provincial energy strategies and industrial zoning policies across the Greater Toronto and Hamilton Area.",
+      "explainMore": "Days after the Ontario government introduced its new data centre strategy, municipal leaders in Toronto and Hamilton moved to enact moratoriums and seek greater council control over server warehouses.\n\nThe provincial government has pushed back against these local hurdles, setting up a policy debate over municipal autonomy versus provincial economic development initiatives.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/11/Doug-Ford-e1795216421626.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12181184/missing-ontario-canada-man-latvia-found-dead/"
+      "sourceUrl": "https://globalnews.ca/news/12182259/ontario-ford-government-data-centre-moratoriums/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.04%",
-        "positive": true
+        "value": "▼ 0.42%",
+        "positive": false
       },
       {
         "name": "S&P 500",
-        "value": "▼ 1.50%",
+        "value": "▼ 0.95%",
         "positive": false
       },
       {
         "name": "Oil",
-        "value": "▼ 1.14%",
+        "value": "▼ 2.24%",
         "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.7027",
+        "value": "0.7019",
         "positive": null
       }
     ],
-    "insight": "Markets show cautious movement with the TSX holding near flat at 52.96 while the S&P 500 pulls back 1.50%. Oil prices softened to 138.58 USD, and the Canadian dollar is holding at 0.7027 against the greenback."
+    "insight": "North American markets pulled back as the TSX lost 0.42% and the S&P 500 dropped 0.95%. Crude oil fell sharply by 2.24% to 135.47, while the Canadian dollar held near 0.7019 against the greenback."
   },
   "yourMoney": {
-    "headline": "Canadian business labour productivity decreases 0.6% in third quarter",
-    "summary": "Statistics Canada reports that the labour productivity of Canadian businesses dipped in Q3 as hours worked outpaced real value-added growth.",
-    "whyItMatters": "For a long-term investor monitoring macroeconomic indicators, productivity trends provide essential insight into broader inflationary pressures and economic momentum relevant to variable-rate mortgage holders.",
-    "source": "Statistics Canada - Economic Accounts",
-    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-eng.htm"
+    "headline": "Why paying off your mortgage quickly may not be the best strategy",
+    "summary": "A new survey shows that 42 per cent of Canadians believe paying down their mortgage sooner offers the greatest financial freedom, though experts examine whether it's always the optimal path.",
+    "whyItMatters": "Relevant for 5-year variable mortgage holders weighing capital allocation between debt acceleration and alternative long-term investments.",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12182408/paying-off-mortgage-quickly/"
   },
   "manufacturing": {
-    "headline": "FedDev Ontario and Federal Investments Target Heavy Manufacturing Modernization",
-    "summary": "Recent federal funding injections across Peel Region and Quebec aim to strengthen supply chain resilience, modernize production lines, and support heavy-duty truck manufacturing.",
-    "whyItMatters": "Directly impacts the broader Ontario and Canadian industrial ecosystem, supply chains, and automation investments relevant to manufacturing and hydraulic engineering sectors.",
-    "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
-    "engineeringHeadline": "Federal Support Bolsters Advanced Production Lines and Industrial Automation",
-    "engineeringSummary": "Initiatives such as PACCAR's heavy-duty truck manufacturing modernization in Quebec and multi-million dollar investments for Peel Region SMEs emphasize upgrading operational capabilities, automation readiness, and supply chain robustness in advanced manufacturing."
+    "headline": "Canada’s business labour productivity dips 0.6% in Q3",
+    "summary": "Statistics Canada reports that Canadian business labour productivity decreased 0.6% in the third quarter following a 1.2% rise in Q2, driven by hours worked rising faster than real value added.",
+    "whyItMatters": "Directly measures operational efficiency across Canadian industrial and manufacturing sectors where output per working hour dictates bottom-line competitiveness.",
+    "source": "Statistics Canada - Economic Accounts",
+    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-eng.htm",
+    "engineeringHeadline": "Auto dealers call for clearer guardrails on EV imports",
+    "engineeringSummary": "Industry stakeholders are pressing Ottawa for strict regulatory guardrails on foreign electric vehicle imports, directly intersecting with domestic automotive supply chains and manufacturing standards."
   },
   "world": {
-    "headline": "Carney recognized with Charlemagne Prize for advancing European unity",
-    "summary": "The board of directors of the Charlemagne Prize has selected Carney for the 2027 award, highlighting closer-than-ever ties between Canada and the European Union.",
-    "whyItMatters": "Signals strengthening transatlantic trade and diplomatic alignments amidst a global economic landscape shaped by protectionism and geopolitical competition.",
-    "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12180563/carney-2027-charlemange-prize/"
+    "headline": "Barrick suspends Pakistan gold mine operations following security attack",
+    "summary": "Canadian mining company Barrick suspended all operations at its Pakistan gold mine following an attack at the site, with no timeline given for resumption.",
+    "whyItMatters": "Highlights significant operational risks and security challenges faced by Canadian multinational resource and engineering firms operating in complex global jurisdictions.",
+    "source": "Global News - World",
+    "sourceUrl": "https://globalnews.ca/news/12181077/pakistan-accuses-india-spy-agency-gold-mine-attack/"
   },
   "lookingAhead": [
     {
       "label": "Today",
-      "text": "Six byelections are being decided across Ontario, including the closely watched rural-urban riding of Brantford—Brant South southwest of Hamilton."
+      "text": "Monitor local weather alerts and wind warnings across southern Ontario, and watch for any updates regarding provincial data centre and energy policy debates."
     },
     {
       "label": "This Week",
-      "text": "Monitor ongoing developments surrounding Canadian mining operations in Pakistan and bilateral trade discussions as international relations evolve."
+      "text": "Keep an eye on federal byelection developments across Ontario and Quebec as they test political momentum for the current government."
     }
   ]
 }
