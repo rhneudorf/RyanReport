@@ -1,98 +1,88 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-11",
   "morningSnapshot": {
-    "headline": "The Ryan Report: Markets retreat as regional weather alerts and trade policy developments take focus",
-    "summary": "Good morning, Ryan. Southern Ontario faces strong westerly wind gusts while markets pull back. On the economic front, Canadian business labour productivity dipped in Q3 as hours worked outpaced real value added."
+    "headline": "Federal deal to protect Stellantis Brampton plant emerges as markets face broad pullback",
+    "summary": "Good morning, Ryan. Federal sources indicate an imminent deal to halt the sale of the Stellantis Brampton plant, while markets retreat globally and trade pressures impact Ontario's industrial sector."
   },
   "topStory": {
     "category": "Local",
-    "location": "Southern Ontario",
-    "headline": "‘Secure loose objects’: Strong winds put much of southern Ontario under alert",
-    "summary": "Environment Canada issued wind warnings across southern Ontario, highlighting strong westerly wind gusts up to 70 to 80 km/h through the afternoon before easing in the evening.",
-    "whyItMatters": "Severe weather alerts across the Niagara Region and surrounding areas demand attention to facility and site security, especially for industrial and manufacturing locations operating across the corridor.",
-    "explainMore": "The federal weather agency warned residents and operators to secure loose objects as strong westerly gusts swept through the region.\n\nFor facilities across the Niagara and Hamilton areas, sudden high-wind events require vigilance around loading docks, outdoor storage, and perimeter infrastructure.\n\nThe alert serves as a timely reminder of local weather volatility impacting regional logistics and facility safety.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP175004371.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "location": "Brampton, Ontario",
+    "headline": "Feds to announce deal to stop sale of Stellantis’ Brampton plant: sources",
+    "summary": "Sources indicate that a federal deal to halt the sale of Stellantis’ Brampton plant could be officially announced as early as Friday morning, preserving a major anchor for Ontario’s automotive and manufacturing ecosystem.",
+    "whyItMatters": "As an engineer in the Ontario manufacturing sector, the stability of domestic automotive footprints directly influences the broader industrial supply chain, tooling demand, and capital investment confidence across the region.",
+    "explainMore": "Details regarding the finalized agreement remain under wraps, but sources close to the discussions say an official announcement is anticipated by Friday morning.\n\nThe potential intervention highlights ongoing federal efforts to safeguard core manufacturing capacity in Ontario amid shifting North American trade dynamics.\n\nMaintaining regional assembly operations supports localized tier-one and tier-two suppliers, reinforcing the broader industrial base that underpins mechanical engineering and automation investments in the province.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/11/Stellantis-brampton-special-envoy-e1795622158519.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Hamilton",
-    "sourceUrl": "https://globalnews.ca/news/12181722/environement-canada-wind-warning/"
+    "sourceUrl": "https://globalnews.ca/ca/news/12188601/stellantis-brampton-plant-sale-deal-federal-government/"
   },
   "stories": [
     {
       "category": "Canada",
-      "headline": "Feds urged to ‘guardrails’ for Chinese vehicles by auto dealers group",
-      "summary": "The auto dealers group is pressing the federal government to adopt guardrails following an earlier deal allowing up to 49,000 Chinese electric vehicles per year at a 6.1 per cent tariff.",
-      "whyItMatters": "Directly impacts Canadian automotive policy, manufacturing competitiveness, and broader trade rules involving foreign EV imports.",
-      "explainMore": "The federal government previously struck a deal permitting the import of up to 49,000 Chinese electric vehicles annually under a 6.1 per cent tariff.\n\nNow, industry representatives are urging Ottawa to implement stronger guardrails to protect domestic manufacturing interests.\n\nThis evolving trade landscape remains critical for anyone tracking the health of Canada's industrial and automotive sectors.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/95d6596c621ec1be37f45eafa23b0d93fbd11d1123cdb5bdf33fee255b952efb.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "headline": "Tariffed Calgary Transit train manufacturer makes request to federal government",
+      "summary": "Calgary Transit is delaying the shipment of 28 new light rail vehicles from the United States due to $49 million in Canadian counter-tariff costs, prompting manufacturer appeals to Ottawa.",
+      "whyItMatters": "Illustrates the direct financial friction and project delays caused by escalating tariff barriers between Canada and the U.S.",
+      "explainMore": "The transit agency's decision to hold off on delivery underscores how reciprocal trade penalties ripple through public infrastructure budgets and cross-border manufacturing supply chains.\n\nManufacturers navigating retaliatory duties face severe cost hurdles, emphasizing the critical need for policy stability in bilateral trade relations.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/trains00000001.png?w=720&h=480&crop=1",
       "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12182761/chinese-vehicle-guardrails-needed-canada-auto-dealers/"
-    },
-    {
-      "category": "Local",
-      "headline": "‘Wrong side of history’: Ford government pushes back on data centre moratoriums",
-      "summary": "As the Ford government rolls out its data centre strategy, Toronto and Hamilton city councils introduced motions to secure more local oversight over energy-incentive server warehouses.",
-      "whyItMatters": "Highlights municipal clashes over provincial energy strategies and industrial zoning policies across the Greater Toronto and Hamilton Area.",
-      "explainMore": "Days after the Ontario government introduced its new data centre strategy, municipal leaders in Toronto and Hamilton moved to enact moratoriums and seek greater council control over server warehouses.\n\nThe provincial government has pushed back against these local hurdles, setting up a policy debate over municipal autonomy versus provincial economic development initiatives.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/11/Doug-Ford-e1795216421626.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12182259/ontario-ford-government-data-centre-moratoriums/"
+      "sourceUrl": "https://globalnews.ca/news/12185742/manufacturer-calgary-transit-trains-federal-government/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▼ 0.42%",
+        "value": "▼ 2.20%",
         "positive": false
       },
       {
         "name": "S&P 500",
-        "value": "▼ 0.95%",
+        "value": "▼ 2.93%",
         "positive": false
       },
       {
         "name": "Oil",
-        "value": "▼ 2.24%",
+        "value": "▼ 0.65%",
         "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.7019",
+        "value": "0.6942",
         "positive": null
       }
     ],
-    "insight": "North American markets pulled back as the TSX lost 0.42% and the S&P 500 dropped 0.95%. Crude oil fell sharply by 2.24% to 135.47, while the Canadian dollar held near 0.7019 against the greenback."
+    "insight": "Equity markets experienced a sharp downturn with the TSX falling 2.20% to 52.07 and the S&P 500 dropping 2.93% to 703.5. Crude oil retreated slightly to $136.33, while the Canadian dollar held at 0.6942 against the U.S. greenback."
   },
   "yourMoney": {
-    "headline": "Why paying off your mortgage quickly may not be the best strategy",
-    "summary": "A new survey shows that 42 per cent of Canadians believe paying down their mortgage sooner offers the greatest financial freedom, though experts examine whether it's always the optimal path.",
-    "whyItMatters": "Relevant for 5-year variable mortgage holders weighing capital allocation between debt acceleration and alternative long-term investments.",
+    "headline": "TD survey reveals over one in three Canadians plan to spend less this holiday season",
+    "summary": "With holiday overspending concerns mounting, recent TD Bank survey data shows that 36 per cent of Canadians intend to cut back on gift expenditures compared to last year.",
+    "whyItMatters": "For a homeowner with a 5-year variable mortgage navigating a volatile rate environment, tighter consumer spending signals broader economic caution that could influence future Bank of Canada monetary policy adjustments.",
     "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12182408/paying-off-mortgage-quickly/"
+    "sourceUrl": "https://globalnews.ca/news/12182028/holiday-shopping-overspent/"
   },
   "manufacturing": {
-    "headline": "Canada’s business labour productivity dips 0.6% in Q3",
-    "summary": "Statistics Canada reports that Canadian business labour productivity decreased 0.6% in the third quarter following a 1.2% rise in Q2, driven by hours worked rising faster than real value added.",
-    "whyItMatters": "Directly measures operational efficiency across Canadian industrial and manufacturing sectors where output per working hour dictates bottom-line competitiveness.",
-    "source": "Statistics Canada - Economic Accounts",
-    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261203/dq261203b-eng.htm",
-    "engineeringHeadline": "Auto dealers call for clearer guardrails on EV imports",
-    "engineeringSummary": "Industry stakeholders are pressing Ottawa for strict regulatory guardrails on foreign electric vehicle imports, directly intersecting with domestic automotive supply chains and manufacturing standards."
+    "headline": "Canada and Ontario commit $10 million to protect farmers and food processors from U.S. tariffs",
+    "summary": "The federal and provincial governments have launched a $10 million Agri-food Trade Resilience Fund to help businesses adapt and expand global sales amidst U.S. tariff pressures.",
+    "whyItMatters": "Directly targets regional trade friction, providing financial mechanisms to help local industrial and processing segments adapt to cross-border tariff headwinds.",
+    "source": "Canada.ca - Business & Industry",
+    "sourceUrl": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-10-million-to-protect-farmers-and-food-processors.html",
+    "engineeringHeadline": "Minister Solomon attends Canada–India AI Hackathon awards ceremony",
+    "engineeringSummary": "Minister Solomon participated in the Canada–India AI Hackathon awards ceremony, highlighting bilateral engagement in advanced digital technologies and artificial intelligence applications relevant to modern industrial engineering."
   },
   "world": {
-    "headline": "Barrick suspends Pakistan gold mine operations following security attack",
-    "summary": "Canadian mining company Barrick suspended all operations at its Pakistan gold mine following an attack at the site, with no timeline given for resumption.",
-    "whyItMatters": "Highlights significant operational risks and security challenges faced by Canadian multinational resource and engineering firms operating in complex global jurisdictions.",
+    "headline": "Gadi Eisenkot set to become Israel’s new prime minister following parliamentary vote",
+    "summary": "Gadi Eisenkot has secured the leadership to become Israel's new prime minister, winning support across diverse parliamentary factions and ousting Benjamin Netanyahu.",
+    "whyItMatters": "Significant leadership shifts in the Middle East carry profound geopolitical implications for global energy markets, defense supply chains, and international trade stability.",
     "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12181077/pakistan-accuses-india-spy-agency-gold-mine-attack/"
+    "sourceUrl": "https://globalnews.ca/news/12187222/israel-eisenkot-netanyahu-parliament-vote/"
   },
   "lookingAhead": [
     {
-      "label": "Today",
-      "text": "Monitor local weather alerts and wind warnings across southern Ontario, and watch for any updates regarding provincial data centre and energy policy debates."
+      "label": "Friday Morning",
+      "text": "Expected federal announcement regarding the finalized deal to halt the sale of Stellantis’ Brampton plant."
     },
     {
-      "label": "This Week",
-      "text": "Keep an eye on federal byelection developments across Ontario and Quebec as they test political momentum for the current government."
+      "label": "Friday",
+      "text": "Final Canada Child Benefit payments of the year set to be distributed to eligible families."
     }
   ]
 }
