@@ -1,88 +1,98 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "morningSnapshot": {
-    "headline": "Federal deal to protect Stellantis Brampton plant emerges as markets face broad pullback",
-    "summary": "Good morning, Ryan. Federal sources indicate an imminent deal to halt the sale of the Stellantis Brampton plant, while markets retreat globally and trade pressures impact Ontario's industrial sector."
+    "headline": "Bank of Canada Rate Hike Impacts Variable Mortgages as Trade and Tech Take Center Stage",
+    "summary": "Good morning, Ryan. Following the Bank of Canada's recent 25 basis-point rate hike to 2.75%, household net worth has softened as liabilities outgrow assets. Meanwhile, trade developments with India and international technology summits highlight key shifts for Canadian industry."
   },
   "topStory": {
-    "category": "Local",
-    "location": "Brampton, Ontario",
-    "headline": "Feds to announce deal to stop sale of Stellantis’ Brampton plant: sources",
-    "summary": "Sources indicate that a federal deal to halt the sale of Stellantis’ Brampton plant could be officially announced as early as Friday morning, preserving a major anchor for Ontario’s automotive and manufacturing ecosystem.",
-    "whyItMatters": "As an engineer in the Ontario manufacturing sector, the stability of domestic automotive footprints directly influences the broader industrial supply chain, tooling demand, and capital investment confidence across the region.",
-    "explainMore": "Details regarding the finalized agreement remain under wraps, but sources close to the discussions say an official announcement is anticipated by Friday morning.\n\nThe potential intervention highlights ongoing federal efforts to safeguard core manufacturing capacity in Ontario amid shifting North American trade dynamics.\n\nMaintaining regional assembly operations supports localized tier-one and tier-two suppliers, reinforcing the broader industrial base that underpins mechanical engineering and automation investments in the province.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/11/Stellantis-brampton-special-envoy-e1795622158519.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "source": "Global News - Hamilton",
-    "sourceUrl": "https://globalnews.ca/ca/news/12188601/stellantis-brampton-plant-sale-deal-federal-government/"
+    "category": "Your Money",
+    "location": "Ottawa, Ontario",
+    "headline": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+    "summary": "The Bank of Canada increased its target for the overnight rate by 25 basis points to 2.75%, bringing the Bank Rate to 3% and the deposit rate to 2.70%.",
+    "whyItMatters": "As a 5-year variable rate mortgage holder in Beamsville, this immediate 25 basis-point increase directly raises your borrowing costs and impacts household cash flow.",
+    "explainMore": "Governor Tiff Macklem discussed the key issues involved in the Governing Council’s deliberations during the policy decision press conference.\n\nSimultaneously, Statistics Canada reported that the net worth of Canadian households edged down in the third quarter of 2026. Liabilities outgrew assets during this period, weighed down by softening real estate values and more modest gains in equity markets.",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
+    "source": "Bank of Canada",
+    "sourceUrl": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
   },
   "stories": [
     {
       "category": "Canada",
-      "headline": "Tariffed Calgary Transit train manufacturer makes request to federal government",
-      "summary": "Calgary Transit is delaying the shipment of 28 new light rail vehicles from the United States due to $49 million in Canadian counter-tariff costs, prompting manufacturer appeals to Ottawa.",
-      "whyItMatters": "Illustrates the direct financial friction and project delays caused by escalating tariff barriers between Canada and the U.S.",
-      "explainMore": "The transit agency's decision to hold off on delivery underscores how reciprocal trade penalties ripple through public infrastructure budgets and cross-border manufacturing supply chains.\n\nManufacturers navigating retaliatory duties face severe cost hurdles, emphasizing the critical need for policy stability in bilateral trade relations.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/trains00000001.png?w=720&h=480&crop=1",
+      "headline": "Canada, India finalize ‘most ambitious’ free trade agreement, Carney says",
+      "summary": "Prime Minister Mark Carney welcomed Indian Prime Minister Narendra Modi to his office in Ottawa to finalize what is described as an ambitious free trade agreement.",
+      "whyItMatters": "Expanded international trade frameworks can influence supply chains, material costs, and export opportunities for Ontario's industrial and manufacturing sectors.",
+      "explainMore": "Indian flags were set up around the parliamentary precinct ahead of Prime Minister Mark Carney welcoming Modi. The visit aims to show that the two countries are working toward an enhanced trading relationship, balancing economic opportunities with security considerations.\n\nIn tandem with diplomatic meetings, bilateral initiatives have brought together students to build AI prototypes in healthcare, pointing to expanding technological collaboration between the nations.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12185742/manufacturer-calgary-transit-trains-federal-government/"
+      "sourceUrl": "https://globalnews.ca/news/12190297/indias-modi-in-ottawa/"
+    },
+    {
+      "category": "Local",
+      "headline": "‘Short-sighted’: Ford government slams Toronto’s ‘hyperscale’ data centre moratorium",
+      "summary": "Ontario Premier Doug Ford criticized Toronto city councillors as 'short-sighted' and called on Mayor Chow to reverse a newly voted moratorium on hyperscale data centres.",
+      "whyItMatters": "Provincial energy policies and municipal infrastructure decisions directly affect regional power availability and industrial development across Southern Ontario.",
+      "explainMore": "The vote by Toronto city council to enact the data centre moratorium was immediately met with strong pushback from the provincial government, highlighting ongoing tensions between municipal land-use controls and provincial economic development goals.",
+      "image": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Hamilton",
+      "sourceUrl": "https://globalnews.ca/news/12189060/toronto-data-centre-moratorium-ontario-reaction/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▼ 2.20%",
+        "value": "▼ 0.36%",
         "positive": false
       },
       {
         "name": "S&P 500",
-        "value": "▼ 2.93%",
-        "positive": false
+        "value": "▲ 0.25%",
+        "positive": true
       },
       {
         "name": "Oil",
-        "value": "▼ 0.65%",
+        "value": "▼ 5.47%",
         "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.6942",
+        "value": "0.6953",
         "positive": null
       }
     ],
-    "insight": "Equity markets experienced a sharp downturn with the TSX falling 2.20% to 52.07 and the S&P 500 dropping 2.93% to 703.5. Crude oil retreated slightly to $136.33, while the Canadian dollar held at 0.6942 against the U.S. greenback."
+    "insight": "The TSX dipped 0.36% to 51.88 amid softening equity markets, while crude oil dropped sharply by over 5.4% to $128.87. The Canadian dollar holds steady at 0.6953 against the US greenback."
   },
   "yourMoney": {
-    "headline": "TD survey reveals over one in three Canadians plan to spend less this holiday season",
-    "summary": "With holiday overspending concerns mounting, recent TD Bank survey data shows that 36 per cent of Canadians intend to cut back on gift expenditures compared to last year.",
-    "whyItMatters": "For a homeowner with a 5-year variable mortgage navigating a volatile rate environment, tighter consumer spending signals broader economic caution that could influence future Bank of Canada monetary policy adjustments.",
-    "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12182028/holiday-shopping-overspent/"
+    "headline": "Household Net Worth Edges Down as Liabilities Outgrow Assets",
+    "summary": "Statistics Canada reported that household net worth decreased in the third quarter of 2026 as liabilities outpaced assets amidst softening real estate values.",
+    "whyItMatters": "Combined with the Bank of Canada's recent 25 basis-point rate hike to 2.75%, homeowners facing variable mortgages need to closely monitor debt servicing costs.",
+    "source": "Statistics Canada - Economic Accounts",
+    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261211/dq261211a-eng.htm"
   },
   "manufacturing": {
-    "headline": "Canada and Ontario commit $10 million to protect farmers and food processors from U.S. tariffs",
-    "summary": "The federal and provincial governments have launched a $10 million Agri-food Trade Resilience Fund to help businesses adapt and expand global sales amidst U.S. tariff pressures.",
-    "whyItMatters": "Directly targets regional trade friction, providing financial mechanisms to help local industrial and processing segments adapt to cross-border tariff headwinds.",
+    "headline": "Federal Investments Target Supply Chain Resilience and Food Processing Capacity",
+    "summary": "Industry Minister Mélanie Joly announced new investments under the National Food Security Strategy to support innovation, food processing capacity, and supply chain resilience across Canada.",
+    "whyItMatters": "Strengthening domestic supply chains and manufacturing processing capacity supports industrial activity and equipment demand across Ontario engineering sectors.",
     "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-10-million-to-protect-farmers-and-food-processors.html",
-    "engineeringHeadline": "Minister Solomon attends Canada–India AI Hackathon awards ceremony",
-    "engineeringSummary": "Minister Solomon participated in the Canada–India AI Hackathon awards ceremony, highlighting bilateral engagement in advanced digital technologies and artificial intelligence applications relevant to modern industrial engineering."
+    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-investments-under-the-national-food-security-strategy.html",
+    "engineeringHeadline": "Canada-India AI and Technology Collaborations Highlight Automation Potential",
+    "engineeringSummary": "Recent bilateral initiatives, including the Canada-India AI Hackathon and student prototyping events in healthcare, underscore the accelerating integration of advanced automation and computational technologies into industrial systems."
   },
   "world": {
-    "headline": "Gadi Eisenkot set to become Israel’s new prime minister following parliamentary vote",
-    "summary": "Gadi Eisenkot has secured the leadership to become Israel's new prime minister, winning support across diverse parliamentary factions and ousting Benjamin Netanyahu.",
-    "whyItMatters": "Significant leadership shifts in the Middle East carry profound geopolitical implications for global energy markets, defense supply chains, and international trade stability.",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12187222/israel-eisenkot-netanyahu-parliament-vote/"
+    "headline": "Trade Tensions Loom Over G20 Summit as Global Leaders Convene in Miami",
+    "summary": "Trade tensions take center stage as officials gather in Miami for an AI-focused G20 summit featuring discussions on macroeconomic imbalances and energy supply chains.",
+    "whyItMatters": "Macroeconomic shifts, international trade alignments, and energy supply chain discussions directly shape global commodity pricing and industrial manufacturing conditions.",
+    "source": "Global News - Canada",
+    "sourceUrl": "https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit/"
   },
   "lookingAhead": [
     {
-      "label": "Friday Morning",
-      "text": "Expected federal announcement regarding the finalized deal to halt the sale of Stellantis’ Brampton plant."
+      "label": "Monday",
+      "text": "Separate sessions on macroeconomic imbalances and energy supply chains are scheduled at the G20 summit in Miami."
     },
     {
-      "label": "Friday",
-      "text": "Final Canada Child Benefit payments of the year set to be distributed to eligible families."
+      "label": "Tuesday",
+      "text": "Discussions focused on artificial intelligence and technological innovation are set to take place at the G20 summit."
     }
   ]
 }
