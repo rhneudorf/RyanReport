@@ -1,40 +1,30 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "morningSnapshot": {
-    "headline": "Bank of Canada Rate Hike Impacts Variable Mortgages as Trade and Tech Take Center Stage",
-    "summary": "Good morning, Ryan. Following the Bank of Canada's recent 25 basis-point rate hike to 2.75%, household net worth has softened as liabilities outgrow assets. Meanwhile, trade developments with India and international technology summits highlight key shifts for Canadian industry."
+    "headline": "Bank of Canada Raises Policy Rate to 2.75%; India Trade Deal Concluded",
+    "summary": "Good morning, Ryan. The Bank of Canada has hiked its overnight rate by 25 basis points to 2.75%, directly impacting your 5-year variable mortgage. Meanwhile, Ottawa has concluded a major comprehensive economic partnership agreement with India, offering new horizons for Canadian manufacturing and trade."
   },
   "topStory": {
     "category": "Your Money",
     "location": "Ottawa, Ontario",
     "headline": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-    "summary": "The Bank of Canada increased its target for the overnight rate by 25 basis points to 2.75%, bringing the Bank Rate to 3% and the deposit rate to 2.70%.",
-    "whyItMatters": "As a 5-year variable rate mortgage holder in Beamsville, this immediate 25 basis-point increase directly raises your borrowing costs and impacts household cash flow.",
-    "explainMore": "Governor Tiff Macklem discussed the key issues involved in the Governing Council’s deliberations during the policy decision press conference.\n\nSimultaneously, Statistics Canada reported that the net worth of Canadian households edged down in the third quarter of 2026. Liabilities outgrew assets during this period, weighed down by softening real estate values and more modest gains in equity markets.",
+    "summary": "The Bank of Canada increased its target for the overnight rate to 2.75%, pushing the Bank Rate to 3% and the deposit rate to 2.70%.",
+    "whyItMatters": "As a homeowner with a 5-year variable mortgage, this 25 basis point hike directly increases your borrowing costs, making interest management a top priority.",
+    "explainMore": "Governor Tiff Macklem and the Governing Council deliberated on key economic pressures before announcing the rate increase to 2.75% on December 9, 2026. This adjustment follows ongoing assessments of inflation and economic activity.\n\nFor households managing variable-rate debt or real estate liabilities, the tightening monetary policy signals a tighter lending environment. Net worth figures from Statistics Canada already show household net worth edging down as liabilities outgrow assets amid softening real estate values.\n\nBorrowers will need to evaluate their cash flow closely as commercial lenders pass the overnight rate hike through to prime rates, directly impacting monthly variable mortgage service costs.",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
     "source": "Bank of Canada",
     "sourceUrl": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
   },
   "stories": [
     {
-      "category": "Canada",
-      "headline": "Canada, India finalize ‘most ambitious’ free trade agreement, Carney says",
-      "summary": "Prime Minister Mark Carney welcomed Indian Prime Minister Narendra Modi to his office in Ottawa to finalize what is described as an ambitious free trade agreement.",
-      "whyItMatters": "Expanded international trade frameworks can influence supply chains, material costs, and export opportunities for Ontario's industrial and manufacturing sectors.",
-      "explainMore": "Indian flags were set up around the parliamentary precinct ahead of Prime Minister Mark Carney welcoming Modi. The visit aims to show that the two countries are working toward an enhanced trading relationship, balancing economic opportunities with security considerations.\n\nIn tandem with diplomatic meetings, bilateral initiatives have brought together students to build AI prototypes in healthcare, pointing to expanding technological collaboration between the nations.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Modi-e1797087704112.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12190297/indias-modi-in-ottawa/"
-    },
-    {
-      "category": "Local",
-      "headline": "‘Short-sighted’: Ford government slams Toronto’s ‘hyperscale’ data centre moratorium",
-      "summary": "Ontario Premier Doug Ford criticized Toronto city councillors as 'short-sighted' and called on Mayor Chow to reverse a newly voted moratorium on hyperscale data centres.",
-      "whyItMatters": "Provincial energy policies and municipal infrastructure decisions directly affect regional power availability and industrial development across Southern Ontario.",
-      "explainMore": "The vote by Toronto city council to enact the data centre moratorium was immediately met with strong pushback from the provincial government, highlighting ongoing tensions between municipal land-use controls and provincial economic development goals.",
-      "image": "https://globalnews.ca/wp-content/uploads/2024/11/CP170091438.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12189060/toronto-data-centre-moratorium-ontario-reaction/"
+      "category": "Manufacturing & Trade",
+      "headline": "Minister Sidhu meets with India’s Minister of Commerce and Industry and welcomes conclusion of negotiations on Canada-India comprehensive economic partnership agreement",
+      "summary": "Prime Ministers Mark Carney and Shri Narendra Modi joined trade ministers to announce the conclusion of negotiations on the Canada-India CEPA, opening access to a market of nearly 1.5 billion people.",
+      "whyItMatters": "Expands international trade channels for Canadian businesses and industrial sectors looking toward fast-growing major global economies.",
+      "explainMore": "During an official visit by India to Canada, trade officials finalized the comprehensive economic partnership agreement. Prime Minister Mark Carney and Indian Prime Minister Narendra Modi welcomed the milestone.\n\nThe agreement is designed to create stronger bilateral commercial ties, giving Canadian enterprises expanded access to a massive consumer and industrial base of nearly 1.5 billion people.",
+      "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80",
+      "source": "Canada.ca - Business & Industry",
+      "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html"
     }
   ],
   "markets": {
@@ -56,43 +46,43 @@
       },
       {
         "name": "CAD / USD",
-        "value": "0.6953",
+        "value": "0.6949",
         "positive": null
       }
     ],
-    "insight": "The TSX dipped 0.36% to 51.88 amid softening equity markets, while crude oil dropped sharply by over 5.4% to $128.87. The Canadian dollar holds steady at 0.6953 against the US greenback."
+    "insight": "The TSX dipped 0.36% to 51.88 alongside a sharp 5.47% drop in oil prices to $128.87. Meanwhile, the Canadian dollar holds at 0.6949 against the US greenback."
   },
   "yourMoney": {
     "headline": "Household Net Worth Edges Down as Liabilities Outgrow Assets",
-    "summary": "Statistics Canada reported that household net worth decreased in the third quarter of 2026 as liabilities outpaced assets amidst softening real estate values.",
-    "whyItMatters": "Combined with the Bank of Canada's recent 25 basis-point rate hike to 2.75%, homeowners facing variable mortgages need to closely monitor debt servicing costs.",
+    "summary": "Statistics Canada reports that Canadian household net worth dipped in the third quarter of 2026 due to softening real estate values and rising liabilities.",
+    "whyItMatters": "Provides vital macroeconomic context for property owners navigating higher interest rates and variable mortgage adjustments.",
     "source": "Statistics Canada - Economic Accounts",
     "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261211/dq261211a-eng.htm"
   },
   "manufacturing": {
-    "headline": "Federal Investments Target Supply Chain Resilience and Food Processing Capacity",
-    "summary": "Industry Minister Mélanie Joly announced new investments under the National Food Security Strategy to support innovation, food processing capacity, and supply chain resilience across Canada.",
-    "whyItMatters": "Strengthening domestic supply chains and manufacturing processing capacity supports industrial activity and equipment demand across Ontario engineering sectors.",
+    "headline": "Government of Canada Advances AI Literacy and Industrial Innovation",
+    "summary": "Minister Evan Solomon announced the launch of 'AI for All: Essentials for Canadians' under the National Artificial Intelligence Strategy.",
+    "whyItMatters": "Drives digital skills and advanced technology adoption relevant to modern manufacturing environments and automation strategies.",
     "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-investments-under-the-national-food-security-strategy.html",
-    "engineeringHeadline": "Canada-India AI and Technology Collaborations Highlight Automation Potential",
-    "engineeringSummary": "Recent bilateral initiatives, including the Canada-India AI Hackathon and student prototyping events in healthcare, underscore the accelerating integration of advanced automation and computational technologies into industrial systems."
+    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html",
+    "engineeringHeadline": "Canada and India Collaborate on Healthcare AI Prototypes",
+    "engineeringSummary": "Bilateral student initiatives are bringing young engineering and technical minds together to build practical artificial intelligence prototypes, supporting innovation in resource utilization."
   },
   "world": {
-    "headline": "Trade Tensions Loom Over G20 Summit as Global Leaders Convene in Miami",
-    "summary": "Trade tensions take center stage as officials gather in Miami for an AI-focused G20 summit featuring discussions on macroeconomic imbalances and energy supply chains.",
-    "whyItMatters": "Macroeconomic shifts, international trade alignments, and energy supply chain discussions directly shape global commodity pricing and industrial manufacturing conditions.",
-    "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit/"
+    "headline": "Trump Pushes Zelenskyy for a Deal as Conflict Pressures Continue",
+    "summary": "As Russian strikes continue to hammer Ukraine, international pressure mounts on Kyiv to pursue a negotiated settlement.",
+    "whyItMatters": "Geopolitical friction in Eastern Europe continues to influence global energy markets, supply chains, and industrial commodities.",
+    "source": "Global News - World",
+    "sourceUrl": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal/"
   },
   "lookingAhead": [
     {
-      "label": "Monday",
-      "text": "Separate sessions on macroeconomic imbalances and energy supply chains are scheduled at the G20 summit in Miami."
+      "label": "February 22, 2027",
+      "text": "Pope Leo is scheduled to create his first new cardinals at a special consistory ceremony."
     },
     {
-      "label": "Tuesday",
-      "text": "Discussions focused on artificial intelligence and technological innovation are set to take place at the G20 summit."
+      "label": "This Week",
+      "text": "Monitor commercial bank prime rate adjustments following the Bank of Canada's 25 basis point policy rate increase."
     }
   ]
 }
