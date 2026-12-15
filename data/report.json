@@ -1,88 +1,102 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "morningSnapshot": {
-    "headline": "Bank of Canada Raises Policy Rate to 2.75%; India Trade Deal Concluded",
-    "summary": "Good morning, Ryan. The Bank of Canada has hiked its overnight rate by 25 basis points to 2.75%, directly impacting your 5-year variable mortgage. Meanwhile, Ottawa has concluded a major comprehensive economic partnership agreement with India, offering new horizons for Canadian manufacturing and trade."
+    "headline": "Trade Expansion and Manufacturing Focus Highlight Monday's Briefing",
+    "summary": "Prime Ministers Mark Carney and Narendra Modi announce the conclusion of the Canada-India CEPA trade agreement, while federal funds target food processing innovation in Southern Ontario and steel support in Sault Ste. Marie."
   },
   "topStory": {
-    "category": "Your Money",
-    "location": "Ottawa, Ontario",
-    "headline": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-    "summary": "The Bank of Canada increased its target for the overnight rate to 2.75%, pushing the Bank Rate to 3% and the deposit rate to 2.70%.",
-    "whyItMatters": "As a homeowner with a 5-year variable mortgage, this 25 basis point hike directly increases your borrowing costs, making interest management a top priority.",
-    "explainMore": "Governor Tiff Macklem and the Governing Council deliberated on key economic pressures before announcing the rate increase to 2.75% on December 9, 2026. This adjustment follows ongoing assessments of inflation and economic activity.\n\nFor households managing variable-rate debt or real estate liabilities, the tightening monetary policy signals a tighter lending environment. Net worth figures from Statistics Canada already show household net worth edging down as liabilities outgrow assets amid softening real estate values.\n\nBorrowers will need to evaluate their cash flow closely as commercial lenders pass the overnight rate hike through to prime rates, directly impacting monthly variable mortgage service costs.",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80",
-    "source": "Bank of Canada",
-    "sourceUrl": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+    "category": "Manufacturing & Trade",
+    "location": "Ottawa / Sault Ste. Marie",
+    "headline": "Minister Sidhu meets with India’s Minister of Commerce and Industry and welcomes conclusion of negotiations on Canada-India comprehensive economic partnership agreement",
+    "summary": "Prime Ministers Mark Carney and Narendra Modi joined Canadian and Indian trade ministers to announce the conclusion of negotiations on the Canada-India comprehensive economic partnership agreement (CEPA), opening access to a market of nearly 1.5 billion people.",
+    "whyItMatters": "Broader international trade agreements directly impact raw material procurement, export supply chains, and industrial demand across Canada's manufacturing sectors.",
+    "explainMore": "During the official visit by India to Canada, Prime Minister Mark Carney and Prime Minister Shri Narendra Modi highlighted the strategic value of international trade and pension investments.\n\nThe newly concluded Comprehensive Economic Partnership Agreement (CEPA) is designed to give Canadian businesses greater access to a rapidly growing major global market.\n\nAs trade parameters shift, industrial operations across Ontario will need to monitor how new bilateral frameworks influence supply availability and downstream equipment demand.",
+    "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80",
+    "source": "Canada.ca - Business & Industry",
+    "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html"
   },
   "stories": [
     {
+      "category": "Local",
+      "headline": "Ford government faces increasing pressure to extend home buyers HST rebate beyond April",
+      "summary": "An uptick in sales—doubling 2025 numbers to 16,000 since the home buyers HST rebate began—is driving intense calls for the Ford government to extend the program past April.",
+      "whyItMatters": "As a homeowner in the Niagara region, housing demand and regional tax policies directly influence property valuations and regional construction activity.",
+      "explainMore": "The home buyers HST rebate program has driven significant activity in the residential housing market since its inception, recording 16,000 sales.\n\nWith the April deadline approaching, industry groups and municipal stakeholders are pushing for an extension to sustain market momentum.\n\nFailure to extend the rebate risks a sharp cool-down in housing demand across Southern Ontario.",
+      "image": "https://globalnews.ca/wp-content/uploads/2024/09/IMG_8613.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Hamilton",
+      "sourceUrl": "https://globalnews.ca/news/12190805/ford-government-faces-increasing-pressure-to-extend-home-buyers-hst-rebate-beyond-april/"
+    },
+    {
       "category": "Manufacturing & Trade",
-      "headline": "Minister Sidhu meets with India’s Minister of Commerce and Industry and welcomes conclusion of negotiations on Canada-India comprehensive economic partnership agreement",
-      "summary": "Prime Ministers Mark Carney and Shri Narendra Modi joined trade ministers to announce the conclusion of negotiations on the Canada-India CEPA, opening access to a market of nearly 1.5 billion people.",
-      "whyItMatters": "Expands international trade channels for Canadian businesses and industrial sectors looking toward fast-growing major global economies.",
-      "explainMore": "During an official visit by India to Canada, trade officials finalized the comprehensive economic partnership agreement. Prime Minister Mark Carney and Indian Prime Minister Narendra Modi welcomed the milestone.\n\nThe agreement is designed to create stronger bilateral commercial ties, giving Canadian enterprises expanded access to a massive consumer and industrial base of nearly 1.5 billion people.",
-      "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80",
-      "source": "Canada.ca - Business & Industry",
-      "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html"
+      "headline": "Stellantis to idle production at Windsor plant for 8 weeks in early 2027",
+      "summary": "Stellantis announced plans to temporarily shut down production for eight weeks at its Windsor assembly plant in the new year.",
+      "whyItMatters": "Automotive assembly shutdowns ripple directly through Ontario's industrial supply chain, impacting component manufacturers, machine builders, and hydraulic cylinder suppliers.",
+      "explainMore": "The eight-week production pause at the Windsor assembly facility highlights ongoing adjustments within the domestic automotive manufacturing footprint.\n\nExtended idling schedules affect tier-one and tier-two component suppliers throughout Southwestern Ontario.\n\nManufacturers dependent on automotive programs must navigate these planned disruptions as vehicle makers retool and manage inventory.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/2665c01ed96d59043cb40ca423853581249ba4b7f4267705fac4fdc2d5ca070e.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Hamilton",
+      "sourceUrl": "https://globalnews.ca/news/12191911/stellantis-windsor-plant-production/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▼ 0.36%",
+        "value": "▼ 0.89%",
         "positive": false
       },
       {
         "name": "S&P 500",
-        "value": "▲ 0.25%",
-        "positive": true
-      },
-      {
-        "name": "Oil",
-        "value": "▼ 5.47%",
+        "value": "▼ 1.11%",
         "positive": false
       },
       {
+        "name": "Oil",
+        "value": "▲ 0.54%",
+        "positive": true
+      },
+      {
         "name": "CAD / USD",
-        "value": "0.6949",
+        "value": "0.6937",
         "positive": null
       }
     ],
-    "insight": "The TSX dipped 0.36% to 51.88 alongside a sharp 5.47% drop in oil prices to $128.87. Meanwhile, the Canadian dollar holds at 0.6949 against the US greenback."
+    "insight": "North American equity indices pulled back moderately while crude oil ticked higher to $129.57. The Canadian dollar holds at 0.6937 against the US greenback following last week's 25 basis point rate hike by the Bank of Canada to 2.75%."
   },
   "yourMoney": {
-    "headline": "Household Net Worth Edges Down as Liabilities Outgrow Assets",
-    "summary": "Statistics Canada reports that Canadian household net worth dipped in the third quarter of 2026 due to softening real estate values and rising liabilities.",
-    "whyItMatters": "Provides vital macroeconomic context for property owners navigating higher interest rates and variable mortgage adjustments.",
-    "source": "Statistics Canada - Economic Accounts",
-    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261211/dq261211a-eng.htm"
+    "headline": "Grocery Prices Up 1.5% Year-Over-Year in November as Holiday Shopping Peaks",
+    "summary": "New Statistics Canada data shows store-bought food prices rose 1.5 percent year-over-year in November, maintaining household budget pressures.",
+    "whyItMatters": "Following the Bank of Canada's recent rate hike to 2.75%, tracking grocery inflation helps gauge total household expenditures alongside variable-rate mortgage obligations.",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12191747/holiday-grocery-prices-canada/"
   },
   "manufacturing": {
-    "headline": "Government of Canada Advances AI Literacy and Industrial Innovation",
-    "summary": "Minister Evan Solomon announced the launch of 'AI for All: Essentials for Canadians' under the National Artificial Intelligence Strategy.",
-    "whyItMatters": "Drives digital skills and advanced technology adoption relevant to modern manufacturing environments and automation strategies.",
+    "headline": "Government of Canada Launches Regional Food Processing Innovation Fund in Southern Ontario",
+    "summary": "Ottawa is accepting applications for federal funding to help Southern Ontario food processors modernize operations, expand production capabilities, and strengthen supply chains.",
+    "whyItMatters": "Equipment modernization and factory automation grants stimulate capital expenditure demand for industrial machinery, hydraulic systems, and automated welding cells.",
     "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html",
-    "engineeringHeadline": "Canada and India Collaborate on Healthcare AI Prototypes",
-    "engineeringSummary": "Bilateral student initiatives are bringing young engineering and technical minds together to build practical artificial intelligence prototypes, supporting innovation in resource utilization."
+    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-launches-regional-food-processing-innovation-fund-in-southern-ontario.html",
+    "engineeringHeadline": "Minister Joly Announces Support for Steel and Defence at Algoma Steel",
+    "engineeringSummary": "Industry Minister Mélanie Joly visited Algoma Steel Inc.'s Sault Ste. Marie facility to announce targeted federal support for the domestic steel and defence manufacturing sectors."
   },
   "world": {
-    "headline": "Trump Pushes Zelenskyy for a Deal as Conflict Pressures Continue",
-    "summary": "As Russian strikes continue to hammer Ukraine, international pressure mounts on Kyiv to pursue a negotiated settlement.",
-    "whyItMatters": "Geopolitical friction in Eastern Europe continues to influence global energy markets, supply chains, and industrial commodities.",
+    "headline": "Trump Pushes Zelenskyy to 'Make a Deal' Amid Heavy Russian Strikes",
+    "summary": "U.S. leadership urges Ukrainian President Volodymyr Zelenskyy to pursue a settlement as infrastructure hammering continues and fragile ceasefires struggle to hold.",
+    "whyItMatters": "Geopolitical friction and major European security developments directly influence global industrial supply chains, energy markets, and defense manufacturing priorities.",
     "source": "Global News - World",
     "sourceUrl": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal/"
   },
   "lookingAhead": [
     {
-      "label": "February 22, 2027",
-      "text": "Pope Leo is scheduled to create his first new cardinals at a special consistory ceremony."
+      "label": "This Week",
+      "text": "Prime Minister Mark Carney participates in G20 summit discussions focusing on international co-operation, economic policy, and AI security."
     },
     {
-      "label": "This Week",
-      "text": "Monitor commercial bank prime rate adjustments following the Bank of Canada's 25 basis point policy rate increase."
+      "label": "Upcoming",
+      "text": "Minister Joly's post-tour briefings regarding federal investments at Algoma Steel's Sault Ste. Marie facility."
+    },
+    {
+      "label": "Ongoing",
+      "text": "Monitor Southern Ontario manufacturing funding applications under the newly launched Regional Food Processing Innovation Fund."
     }
   ]
 }
