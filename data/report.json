@@ -1,102 +1,88 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "morningSnapshot": {
-    "headline": "Trade Expansion and Manufacturing Focus Highlight Monday's Briefing",
-    "summary": "Prime Ministers Mark Carney and Narendra Modi announce the conclusion of the Canada-India CEPA trade agreement, while federal funds target food processing innovation in Southern Ontario and steel support in Sault Ste. Marie."
+    "headline": "Trade Stalemate, Algoma Steel Funding, and Bank of Canada AI Warnings Set the Tone",
+    "summary": "Good morning, Ryan. As Canadian trade talks remain stalled with the U.S. and the Bank of Canada flags AI risks to financial stability, domestic manufacturing receives a vital boost with a $31.5 million injection for Algoma Steel."
   },
   "topStory": {
-    "category": "Manufacturing & Trade",
-    "location": "Ottawa / Sault Ste. Marie",
-    "headline": "Minister Sidhu meets with India’s Minister of Commerce and Industry and welcomes conclusion of negotiations on Canada-India comprehensive economic partnership agreement",
-    "summary": "Prime Ministers Mark Carney and Narendra Modi joined Canadian and Indian trade ministers to announce the conclusion of negotiations on the Canada-India comprehensive economic partnership agreement (CEPA), opening access to a market of nearly 1.5 billion people.",
-    "whyItMatters": "Broader international trade agreements directly impact raw material procurement, export supply chains, and industrial demand across Canada's manufacturing sectors.",
-    "explainMore": "During the official visit by India to Canada, Prime Minister Mark Carney and Prime Minister Shri Narendra Modi highlighted the strategic value of international trade and pension investments.\n\nThe newly concluded Comprehensive Economic Partnership Agreement (CEPA) is designed to give Canadian businesses greater access to a rapidly growing major global market.\n\nAs trade parameters shift, industrial operations across Ontario will need to monitor how new bilateral frameworks influence supply availability and downstream equipment demand.",
-    "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80",
-    "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html"
+    "category": "Canada",
+    "location": "Ottawa / Washington",
+    "headline": "Trump says U.S. will ‘probably’ make Canada deal as Carney says no progress",
+    "summary": "Prime Minister Mark Carney stated that Canada and the U.S. are no closer to finalizing a new trade deal than they were a month ago in China, despite Donald Trump's assertion that the U.S. will 'probably' make a deal.",
+    "whyItMatters": "Cross-border trade stability is foundational for Ontario's industrial and manufacturing sectors, directly dictating supply chain flow and operational certainty.",
+    "explainMore": "Prime Minister Mark Carney reported to reporters that bilateral discussions have not advanced past the baseline established a month prior during talks in China. While U.S. President Donald Trump expressed a casual optimism that a deal would 'probably' be reached, the lack of concrete progress leaves industrial sectors navigating heightened policy uncertainty.\n\nFor manufacturers dependent on predictable cross-border logistics and tariff frameworks, this ongoing gap between political posturing and substantive negotiation underscores the need for robust domestic supply chain contingencies. Ottawa's recent strategic interventions in key industrial sectors reflect the urgency of insulating the domestic market from prolonged trade friction.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/trump-carney-dec-15.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "source": "Global News - Canada",
+    "sourceUrl": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/"
   },
   "stories": [
     {
       "category": "Local",
-      "headline": "Ford government faces increasing pressure to extend home buyers HST rebate beyond April",
-      "summary": "An uptick in sales—doubling 2025 numbers to 16,000 since the home buyers HST rebate began—is driving intense calls for the Ford government to extend the program past April.",
-      "whyItMatters": "As a homeowner in the Niagara region, housing demand and regional tax policies directly influence property valuations and regional construction activity.",
-      "explainMore": "The home buyers HST rebate program has driven significant activity in the residential housing market since its inception, recording 16,000 sales.\n\nWith the April deadline approaching, industry groups and municipal stakeholders are pushing for an extension to sustain market momentum.\n\nFailure to extend the rebate risks a sharp cool-down in housing demand across Southern Ontario.",
-      "image": "https://globalnews.ca/wp-content/uploads/2024/09/IMG_8613.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "headline": "Stellantis deal preserves 7K jobs despite Windsor production pause, Carney says",
+      "summary": "Prime Minister Mark Carney confirms a deal with Stellantis preserves over 7,000 jobs, following the automaker's announcement to idle its Windsor plant for eight weeks.",
+      "whyItMatters": "Automotive shutdowns ripple directly through Southern Ontario's broader manufacturing and metal supply chains, including hydraulic component demand.",
+      "explainMore": "Stellantis announced plans to temporarily idle its assembly plant in Windsor, Ontario, for an eight-week stretch early next year. However, federal negotiations have secured a formal agreement aimed at preserving more than 7,000 direct jobs through the transition.\n\nThis operational pause highlights the cyclical adjustments hitting vehicle assembly lines, which subsequently constrain component suppliers across the Windsor-Quebec corridor. Maintaining regional talent and core capacity through these production windows remains critical for the automotive ecosystem.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/24477691f5294c550d2a5f5e0ba981c9551fce980bb1562ada778510fdb5a92a.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12190805/ford-government-faces-increasing-pressure-to-extend-home-buyers-hst-rebate-beyond-april/"
-    },
-    {
-      "category": "Manufacturing & Trade",
-      "headline": "Stellantis to idle production at Windsor plant for 8 weeks in early 2027",
-      "summary": "Stellantis announced plans to temporarily shut down production for eight weeks at its Windsor assembly plant in the new year.",
-      "whyItMatters": "Automotive assembly shutdowns ripple directly through Ontario's industrial supply chain, impacting component manufacturers, machine builders, and hydraulic cylinder suppliers.",
-      "explainMore": "The eight-week production pause at the Windsor assembly facility highlights ongoing adjustments within the domestic automotive manufacturing footprint.\n\nExtended idling schedules affect tier-one and tier-two component suppliers throughout Southwestern Ontario.\n\nManufacturers dependent on automotive programs must navigate these planned disruptions as vehicle makers retool and manage inventory.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/2665c01ed96d59043cb40ca423853581249ba4b7f4267705fac4fdc2d5ca070e.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12191911/stellantis-windsor-plant-production/"
+      "sourceUrl": "https://globalnews.ca/news/12193504/stellantis-deal-job-protection/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▼ 0.89%",
+        "value": "▼ 0.45%",
         "positive": false
       },
       {
         "name": "S&P 500",
-        "value": "▼ 1.11%",
+        "value": "▼ 1.27%",
         "positive": false
       },
       {
         "name": "Oil",
-        "value": "▲ 0.54%",
-        "positive": true
+        "value": "▼ 1.68%",
+        "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.6937",
+        "value": "0.6925",
         "positive": null
       }
     ],
-    "insight": "North American equity indices pulled back moderately while crude oil ticked higher to $129.57. The Canadian dollar holds at 0.6937 against the US greenback following last week's 25 basis point rate hike by the Bank of Canada to 2.75%."
+    "insight": "North American equities retreated alongside crude oil prices, while the Canadian dollar holds near 0.6925 USD following the Bank of Canada's recent 25 basis point rate hike to 2.75%."
   },
   "yourMoney": {
-    "headline": "Grocery Prices Up 1.5% Year-Over-Year in November as Holiday Shopping Peaks",
-    "summary": "New Statistics Canada data shows store-bought food prices rose 1.5 percent year-over-year in November, maintaining household budget pressures.",
-    "whyItMatters": "Following the Bank of Canada's recent rate hike to 2.75%, tracking grocery inflation helps gauge total household expenditures alongside variable-rate mortgage obligations.",
-    "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12191747/holiday-grocery-prices-canada/"
+    "headline": "AI a ‘flashing yellow light’ for financial stability, Bank of Canada’s Macklem warns",
+    "summary": "Bank of Canada Governor Tiff Macklem highlighted artificial intelligence as a 'flashing yellow light' for financial stability during an address on emerging economic risks.",
+    "whyItMatters": "As a 5-year variable rate mortgage holder navigating a recent rate hike to 2.75%, tracking macroeconomic stability warnings from the central bank provides vital context for household cash flow.",
+    "source": "Global News - Canada",
+    "sourceUrl": "https://globalnews.ca/news/12193919/tiff-macklem-ai-financial-stability-bank-of-canada/"
   },
   "manufacturing": {
-    "headline": "Government of Canada Launches Regional Food Processing Innovation Fund in Southern Ontario",
-    "summary": "Ottawa is accepting applications for federal funding to help Southern Ontario food processors modernize operations, expand production capabilities, and strengthen supply chains.",
-    "whyItMatters": "Equipment modernization and factory automation grants stimulate capital expenditure demand for industrial machinery, hydraulic systems, and automated welding cells.",
-    "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-launches-regional-food-processing-innovation-fund-in-southern-ontario.html",
-    "engineeringHeadline": "Minister Joly Announces Support for Steel and Defence at Algoma Steel",
-    "engineeringSummary": "Industry Minister Mélanie Joly visited Algoma Steel Inc.'s Sault Ste. Marie facility to announce targeted federal support for the domestic steel and defence manufacturing sectors."
+    "headline": "Ottawa vows $31.5M for Algoma Steel to bolster domestic defense and supply chains",
+    "summary": "The federal government has committed $31.5 million through its Strategic Response Fund to support Algoma Steel's domestic expansion, emphasizing self-reliance against foreign steel.",
+    "whyItMatters": "Domestic steel security directly supports Ontario's heavy manufacturing and fabrication sectors by stabilizing raw material inputs.",
+    "source": "Global News - Hamilton",
+    "sourceUrl": "https://globalnews.ca/news/12193232/algoma-steel-federal-funding/",
+    "engineeringHeadline": "Ottawa Highlights AI Literacy and National Strategy Initiatives for Industrial Tech Integration",
+    "engineeringSummary": "The federal government is actively promoting AI literacy courses and regional innovation funding to help manufacturers navigate digital transformation, matching Governor Macklem's focus on productivity."
   },
   "world": {
-    "headline": "Trump Pushes Zelenskyy to 'Make a Deal' Amid Heavy Russian Strikes",
-    "summary": "U.S. leadership urges Ukrainian President Volodymyr Zelenskyy to pursue a settlement as infrastructure hammering continues and fragile ceasefires struggle to hold.",
-    "whyItMatters": "Geopolitical friction and major European security developments directly influence global industrial supply chains, energy markets, and defense manufacturing priorities.",
+    "headline": "Trump rejects AI global rules, states U.S. and China will dictate next steps",
+    "summary": "U.S. President Donald Trump dismissed the need for global AI regulations at the G20, stating that the U.S. and China will decide the future guardrails for super intelligence.",
+    "whyItMatters": "Decisions on artificial intelligence governance by the world's largest economies will shape enterprise technology adoption standards globally, influencing automation and industrial robotics roadmaps.",
     "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal/"
+    "sourceUrl": "https://globalnews.ca/news/12193333/trump-ai-guardrails-xi-jinping-china-g20/"
   },
   "lookingAhead": [
     {
       "label": "This Week",
-      "text": "Prime Minister Mark Carney participates in G20 summit discussions focusing on international co-operation, economic policy, and AI security."
-    },
-    {
-      "label": "Upcoming",
-      "text": "Minister Joly's post-tour briefings regarding federal investments at Algoma Steel's Sault Ste. Marie facility."
+      "text": "Monitor Porter Airlines operations following the pilots' 72-hour strike notice."
     },
     {
       "label": "Ongoing",
-      "text": "Monitor Southern Ontario manufacturing funding applications under the newly launched Regional Food Processing Innovation Fund."
+      "text": "Track developments in Canada-U.S. trade negotiations as Prime Minister Mark Carney evaluates progress at the G20."
     }
   ]
 }
