@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-19",
   "morningSnapshot": {
-    "headline": "Trade Stalemate, Algoma Steel Funding, and Bank of Canada AI Warnings Set the Tone",
-    "summary": "Good morning, Ryan. As Canadian trade talks remain stalled with the U.S. and the Bank of Canada flags AI risks to financial stability, domestic manufacturing receives a vital boost with a $31.5 million injection for Algoma Steel."
+    "headline": "Markets Rally on Tariff Softening, While Bank of Canada Warns of Digital Disruption Risks",
+    "summary": "Stock markets extend gains as U.S. shifts tone, even as Bank of Canada leadership highlights critical payment infrastructure resilience and rate realities for homeowners."
   },
   "topStory": {
-    "category": "Canada",
-    "location": "Ottawa / Washington",
-    "headline": "Trump says U.S. will ‘probably’ make Canada deal as Carney says no progress",
-    "summary": "Prime Minister Mark Carney stated that Canada and the U.S. are no closer to finalizing a new trade deal than they were a month ago in China, despite Donald Trump's assertion that the U.S. will 'probably' make a deal.",
-    "whyItMatters": "Cross-border trade stability is foundational for Ontario's industrial and manufacturing sectors, directly dictating supply chain flow and operational certainty.",
-    "explainMore": "Prime Minister Mark Carney reported to reporters that bilateral discussions have not advanced past the baseline established a month prior during talks in China. While U.S. President Donald Trump expressed a casual optimism that a deal would 'probably' be reached, the lack of concrete progress leaves industrial sectors navigating heightened policy uncertainty.\n\nFor manufacturers dependent on predictable cross-border logistics and tariff frameworks, this ongoing gap between political posturing and substantive negotiation underscores the need for robust domestic supply chain contingencies. Ottawa's recent strategic interventions in key industrial sectors reflect the urgency of insulating the domestic market from prolonged trade friction.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/trump-carney-dec-15.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "category": "Your Money",
+    "location": "Canada",
+    "headline": "Macklem says payment systems could go down for days: ‘Be prepared’",
+    "summary": "Bank of Canada Governor Tiff Macklem has issued a stark warning that payment systems could face multi-day disruptions due to cyberthreats, echoing messages about urban center resilience.",
+    "whyItMatters": "As a homeowner with a 5-year variable mortgage navigating ongoing rate shifts, keeping a close eye on banking stability and maintaining adequate emergency liquidity is vital for household risk management.",
+    "explainMore": "Bank of Canada Governor Tiff Macklem emphasized that financial infrastructure must prepare for extreme digital disruption scenarios, reiterating warnings from Prime Minister Mark Carney regarding potential shutdowns in urban centres.\n\nFinancial experts suggest keeping enough cash on hand to manage daily essential expenses during unexpected digital outages. This caution comes alongside broader discussions on financial stability in the age of artificial intelligence and emerging digital vulnerabilities.\n\nWith the policy rate recently landing at 2.75% following a 25 basis point hike, financial planning must account for both monetary tightening and operational risks within Canada's banking architecture.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/tiff-macklem-year-end.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/"
+    "sourceUrl": "https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/"
   },
   "stories": [
     {
-      "category": "Local",
-      "headline": "Stellantis deal preserves 7K jobs despite Windsor production pause, Carney says",
-      "summary": "Prime Minister Mark Carney confirms a deal with Stellantis preserves over 7,000 jobs, following the automaker's announcement to idle its Windsor plant for eight weeks.",
-      "whyItMatters": "Automotive shutdowns ripple directly through Southern Ontario's broader manufacturing and metal supply chains, including hydraulic component demand.",
-      "explainMore": "Stellantis announced plans to temporarily idle its assembly plant in Windsor, Ontario, for an eight-week stretch early next year. However, federal negotiations have secured a formal agreement aimed at preserving more than 7,000 direct jobs through the transition.\n\nThis operational pause highlights the cyclical adjustments hitting vehicle assembly lines, which subsequently constrain component suppliers across the Windsor-Quebec corridor. Maintaining regional talent and core capacity through these production windows remains critical for the automotive ecosystem.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/24477691f5294c550d2a5f5e0ba981c9551fce980bb1562ada778510fdb5a92a.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12193504/stellantis-deal-job-protection/"
+      "category": "Canada",
+      "headline": "Canada’s military spent 2026 in ‘construction mode’: defence chief",
+      "summary": "National Defence is flush with cash as Prime Minister Mark Carney pushes defence spending upward to meet NATO alliance targets.",
+      "whyItMatters": "Increased federal procurement and construction mode spending directly influence heavy industrial manufacturing, steel demand, and supply chains across Ontario.",
+      "explainMore": "National Defence finds itself operating in heavy construction mode under Prime Minister Mark Carney's administration. The defense chief noted that capital is flowing to meet long-standing NATO alliance spending commitments.\n\nThis capital injection into national defense infrastructure creates secondary ripples across domestic supply chains, impacting heavy industries, component manufacturers, and specialized engineering contractors throughout the country.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Gen.-Jennie-Carignan-e1797694066231.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Canada",
+      "sourceUrl": "https://globalnews.ca/news/12199520/canadas-military-construction-mode/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▼ 0.45%",
-        "positive": false
+        "value": "▲ 0.74%",
+        "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▼ 1.27%",
-        "positive": false
+        "value": "▲ 1.47%",
+        "positive": true
       },
       {
         "name": "Oil",
-        "value": "▼ 1.68%",
-        "positive": false
+        "value": "▲ 0.44%",
+        "positive": true
       },
       {
         "name": "CAD / USD",
-        "value": "0.6925",
+        "value": "0.6933",
         "positive": null
       }
     ],
-    "insight": "North American equities retreated alongside crude oil prices, while the Canadian dollar holds near 0.6925 USD following the Bank of Canada's recent 25 basis point rate hike to 2.75%."
+    "insight": "Stock markets rallied for a third straight day following strong earnings results and a softening of U.S. tariff rhetoric, supporting broader investor sentiment."
   },
   "yourMoney": {
-    "headline": "AI a ‘flashing yellow light’ for financial stability, Bank of Canada’s Macklem warns",
-    "summary": "Bank of Canada Governor Tiff Macklem highlighted artificial intelligence as a 'flashing yellow light' for financial stability during an address on emerging economic risks.",
-    "whyItMatters": "As a 5-year variable rate mortgage holder navigating a recent rate hike to 2.75%, tracking macroeconomic stability warnings from the central bank provides vital context for household cash flow.",
-    "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12193919/tiff-macklem-ai-financial-stability-bank-of-canada/"
+    "headline": "Stock markets rally for 3rd straight day after strong earnings results",
+    "summary": "Wall Street and global markets soared after U.S. President Donald Trump appeared to soften his approach on tariffs and his criticism of the Federal Reserve.",
+    "whyItMatters": "For long-term investors, shifting tariff postures ease immediate cross-border margin pressures and support equity valuations heading into year-end.",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12198564/stock-markets-wall-street-december/"
   },
   "manufacturing": {
-    "headline": "Ottawa vows $31.5M for Algoma Steel to bolster domestic defense and supply chains",
-    "summary": "The federal government has committed $31.5 million through its Strategic Response Fund to support Algoma Steel's domestic expansion, emphasizing self-reliance against foreign steel.",
-    "whyItMatters": "Domestic steel security directly supports Ontario's heavy manufacturing and fabrication sectors by stabilizing raw material inputs.",
-    "source": "Global News - Hamilton",
-    "sourceUrl": "https://globalnews.ca/news/12193232/algoma-steel-federal-funding/",
-    "engineeringHeadline": "Ottawa Highlights AI Literacy and National Strategy Initiatives for Industrial Tech Integration",
-    "engineeringSummary": "The federal government is actively promoting AI literacy courses and regional innovation funding to help manufacturers navigate digital transformation, matching Governor Macklem's focus on productivity."
+    "headline": "Canada invests in the future of green steel and strengthens leadership in critical minerals processing",
+    "summary": "Industry Minister Mélanie Joly announced a $125 million investment in ArcelorMittal Mining Canada for a new pellet grinding, screening, and filtration system in Port-Cartier.",
+    "whyItMatters": "Direct federal investments in green steel production and raw material processing reinforce domestic metal supply chains crucial for Ontario hydraulic cylinder manufacturing and heavy machinery engineering.",
+    "source": "Canada.ca - Business & Industry",
+    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html",
+    "engineeringHeadline": "Analog storage backups seeing rising demand amid digital threats",
+    "engineeringSummary": "Library and Archives Canada reports rising demand for analog storage backups like microfilm, as organizations seek to protect critical engineering records and technical data from sophisticated digital threats and cyberattacks."
   },
   "world": {
-    "headline": "Trump rejects AI global rules, states U.S. and China will dictate next steps",
-    "summary": "U.S. President Donald Trump dismissed the need for global AI regulations at the G20, stating that the U.S. and China will decide the future guardrails for super intelligence.",
-    "whyItMatters": "Decisions on artificial intelligence governance by the world's largest economies will shape enterprise technology adoption standards globally, influencing automation and industrial robotics roadmaps.",
+    "headline": "Germany overhauls intelligence services amid Russian and extremist threats",
+    "summary": "The Bundesrat passed the Intelligence Reform Bill following cabinet presentation and lower house approval to counter rising security challenges.",
+    "whyItMatters": "European security overhauls signal persistent geopolitical friction, influencing global industrial supply stability, defense spending priorities, and international trade corridors.",
     "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12193333/trump-ai-guardrails-xi-jinping-china-g20/"
+    "sourceUrl": "https://globalnews.ca/news/12198508/germany-intelligence-russian-threats/"
   },
   "lookingAhead": [
     {
-      "label": "This Week",
-      "text": "Monitor Porter Airlines operations following the pilots' 72-hour strike notice."
+      "label": "Today",
+      "text": "Monitor year-end market closes and portfolio adjustments following the three-day stock market rally."
     },
     {
-      "label": "Ongoing",
-      "text": "Track developments in Canada-U.S. trade negotiations as Prime Minister Mark Carney evaluates progress at the G20."
+      "label": "This Week",
+      "text": "Review household and business emergency preparedness plans in light of Bank of Canada warnings regarding potential digital banking disruptions."
     }
   ]
 }
