@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "morningSnapshot": {
-    "headline": "Markets Rally on Tariff Softening, While Bank of Canada Warns of Digital Disruption Risks",
-    "summary": "Stock markets extend gains as U.S. shifts tone, even as Bank of Canada leadership highlights critical payment infrastructure resilience and rate realities for homeowners."
+    "headline": "Trade Diversification Gains Ground as Markets Rally and Interest Rates Settle at 2.75%",
+    "summary": "Good morning, Ryan. Canadian non-U.S. exports have hit a 40-year high, while equity markets climb following positive earnings results and a softened approach on tariffs. Locally in Ontario, industrial and manufacturing developments continue to adapt to shifting economic pressures."
   },
   "topStory": {
-    "category": "Your Money",
-    "location": "Canada",
-    "headline": "Macklem says payment systems could go down for days: ‘Be prepared’",
-    "summary": "Bank of Canada Governor Tiff Macklem has issued a stark warning that payment systems could face multi-day disruptions due to cyberthreats, echoing messages about urban center resilience.",
-    "whyItMatters": "As a homeowner with a 5-year variable mortgage navigating ongoing rate shifts, keeping a close eye on banking stability and maintaining adequate emergency liquidity is vital for household risk management.",
-    "explainMore": "Bank of Canada Governor Tiff Macklem emphasized that financial infrastructure must prepare for extreme digital disruption scenarios, reiterating warnings from Prime Minister Mark Carney regarding potential shutdowns in urban centres.\n\nFinancial experts suggest keeping enough cash on hand to manage daily essential expenses during unexpected digital outages. This caution comes alongside broader discussions on financial stability in the age of artificial intelligence and emerging digital vulnerabilities.\n\nWith the policy rate recently landing at 2.75% following a 25 basis point hike, financial planning must account for both monetary tightening and operational risks within Canada's banking architecture.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/tiff-macklem-year-end.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "category": "Canada",
+    "location": "Ottawa / National",
+    "headline": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
+    "summary": "Prime Minister Mark Carney stated that Canada's exports to countries other than the U.S. are at their highest level in over 40 years as efforts to diversify global trade partnerships continue.",
+    "whyItMatters": "For Ontario manufacturing, shifting trade exposure and export dynamics directly influence regional industrial demand, supply chains, and the broader economic stability of the manufacturing sector.",
+    "explainMore": "Prime Minister Mark Carney highlighted the milestone on Wednesday, noting that Canadian export channels are successfully expanding beyond traditional U.S. markets.\n\nThis ongoing diversification strategy comes at a critical juncture for Canadian industry, offering alternative avenues for domestic goods and industrial products amidst fluctuating trade policies.\n\nWith national leadership pushing to strengthen international trade ties, manufacturers and industrial operators must monitor how broader supply chain realignments impact material sourcing and international demand.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/167d881efe5164e45a1e0156222b51601cee0623c10b37129958b0bad84edf68.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/"
+    "sourceUrl": "https://globalnews.ca/news/12200167/canada-non-u-s-exports-partnerships/"
   },
   "stories": [
     {
-      "category": "Canada",
-      "headline": "Canada’s military spent 2026 in ‘construction mode’: defence chief",
-      "summary": "National Defence is flush with cash as Prime Minister Mark Carney pushes defence spending upward to meet NATO alliance targets.",
-      "whyItMatters": "Increased federal procurement and construction mode spending directly influence heavy industrial manufacturing, steel demand, and supply chains across Ontario.",
-      "explainMore": "National Defence finds itself operating in heavy construction mode under Prime Minister Mark Carney's administration. The defense chief noted that capital is flowing to meet long-standing NATO alliance spending commitments.\n\nThis capital injection into national defense infrastructure creates secondary ripples across domestic supply chains, impacting heavy industries, component manufacturers, and specialized engineering contractors throughout the country.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Gen.-Jennie-Carignan-e1797694066231.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12199520/canadas-military-construction-mode/"
+      "category": "Your Money",
+      "headline": "Stock markets rally for 3rd straight day after strong earnings results",
+      "summary": "Wall Street and global equities posted a third consecutive day of gains following strong corporate earnings and a perceived softening of U.S. President Donald Trump's approach on tariffs and criticism of the Federal Reserve.",
+      "whyItMatters": "Relief on the tariff and policy front directly supports investor sentiment and long-term market stability, easing near-term pressures on cross-border industrial sectors.",
+      "explainMore": "Equity markets surged as investors reacted positively to corporate financial disclosures and signs of moderating rhetoric regarding trade restrictions.\n\nThe S&P 500 advanced 1.47% to 727.39, reflecting broader risk-on sentiment across North American exchanges.\n\nFor long-term investors, the easing of immediate trade friction risks helps stabilize valuations across industrial and manufacturing supply chains.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177454219-e1797618340770.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Money",
+      "sourceUrl": "https://globalnews.ca/news/12198564/stock-markets-wall-street-december/"
     }
   ],
   "markets": {
@@ -50,39 +50,39 @@
         "positive": null
       }
     ],
-    "insight": "Stock markets rallied for a third straight day following strong earnings results and a softening of U.S. tariff rhetoric, supporting broader investor sentiment."
+    "insight": "Equity markets rallied for a third straight session, driven by strong earnings and easing tariff concerns. The Canadian dollar holds at 0.6933 against the U.S. dollar, while oil trades higher at 136.62."
   },
   "yourMoney": {
-    "headline": "Stock markets rally for 3rd straight day after strong earnings results",
-    "summary": "Wall Street and global markets soared after U.S. President Donald Trump appeared to soften his approach on tariffs and his criticism of the Federal Reserve.",
-    "whyItMatters": "For long-term investors, shifting tariff postures ease immediate cross-border margin pressures and support equity valuations heading into year-end.",
-    "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12198564/stock-markets-wall-street-december/"
+    "headline": "Bank of Canada Policy Rate Holds at 2.75% Following 25 Basis Point Hike",
+    "summary": "With the Bank of Canada's overnight rate sitting at 2.75% following its December adjustment, variable-rate mortgage holders continue to navigate higher borrowing costs.",
+    "whyItMatters": "As a 5-year variable mortgage holder, tracking the central bank's policy rate trajectory remains essential for managing household cash flow and evaluating future interest rate risks.",
+    "source": "Bank of Canada",
+    "sourceUrl": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
   },
   "manufacturing": {
-    "headline": "Canada invests in the future of green steel and strengthens leadership in critical minerals processing",
-    "summary": "Industry Minister Mélanie Joly announced a $125 million investment in ArcelorMittal Mining Canada for a new pellet grinding, screening, and filtration system in Port-Cartier.",
-    "whyItMatters": "Direct federal investments in green steel production and raw material processing reinforce domestic metal supply chains crucial for Ontario hydraulic cylinder manufacturing and heavy machinery engineering.",
+    "headline": "Canada Invests $125M in Green Steel and Critical Minerals Processing Expansion",
+    "summary": "The federal government has announced a $125 million investment in ArcelorMittal Mining Canada to support facility expansion and a new pellet grinding, screening, and filtration system in Port-Cartier.",
+    "whyItMatters": "Continued public and private capital investment in domestic steel production and critical minerals reinforces Canada's industrial supply chain resilience and material availability for regional manufacturing operations.",
     "source": "Canada.ca - Business & Industry",
     "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html",
-    "engineeringHeadline": "Analog storage backups seeing rising demand amid digital threats",
-    "engineeringSummary": "Library and Archives Canada reports rising demand for analog storage backups like microfilm, as organizations seek to protect critical engineering records and technical data from sophisticated digital threats and cyberattacks."
+    "engineeringHeadline": "National Defence Focuses on Infrastructure and Industrial Capacity",
+    "engineeringSummary": "National Defence spent 2026 in 'construction mode' as Prime Minister Mark Carney's administration ramps up defence spending to meet NATO alliance commitments, driving increased demand across domestic manufacturing and engineering sectors."
   },
   "world": {
-    "headline": "Germany overhauls intelligence services amid Russian and extremist threats",
-    "summary": "The Bundesrat passed the Intelligence Reform Bill following cabinet presentation and lower house approval to counter rising security challenges.",
-    "whyItMatters": "European security overhauls signal persistent geopolitical friction, influencing global industrial supply stability, defense spending priorities, and international trade corridors.",
+    "headline": "Germany Overhauls Intelligence Services Amid Rising Security Threats",
+    "summary": "The Bundesrat passed the Intelligence Reform Bill, overhauling Germany's intelligence services to address escalating Russian and extremist threats.",
+    "whyItMatters": "Geopolitical restructuring among major European allies highlights ongoing global security realigned priorities, impacting international industrial defense partnerships and European market stability.",
     "source": "Global News - World",
     "sourceUrl": "https://globalnews.ca/news/12198508/germany-intelligence-russian-threats/"
   },
   "lookingAhead": [
     {
-      "label": "Today",
-      "text": "Monitor year-end market closes and portfolio adjustments following the three-day stock market rally."
+      "label": "March 31, 2027",
+      "text": "Deadline for Ontario's $20 million provincial fund for daycare safety barriers aimed at mitigating vehicle impact risks."
     },
     {
       "label": "This Week",
-      "text": "Review household and business emergency preparedness plans in light of Bank of Canada warnings regarding potential digital banking disruptions."
+      "text": "Monitor retail activity and supply chain adjustments as Amazon Boxing Day sales and early holiday retail trends unfold."
     }
   ]
 }
