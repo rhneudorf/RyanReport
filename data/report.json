@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-23",
   "morningSnapshot": {
-    "headline": "Trade Diversification Gains Ground as Markets Rally and Interest Rates Settle at 2.75%",
-    "summary": "Good morning, Ryan. Canadian non-U.S. exports have hit a 40-year high, while equity markets climb following positive earnings results and a softened approach on tariffs. Locally in Ontario, industrial and manufacturing developments continue to adapt to shifting economic pressures."
+    "headline": "Canadian Economy Expands in October as Manufacturing Lifts GDP by 0.2%",
+    "summary": "Statistics Canada reports real GDP grew 0.2 per cent in October, supported by goods-producing industries, even as financial institutions face heightened warnings regarding AI-enabled cyber disruptions."
   },
   "topStory": {
     "category": "Canada",
     "location": "Ottawa / National",
-    "headline": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
-    "summary": "Prime Minister Mark Carney stated that Canada's exports to countries other than the U.S. are at their highest level in over 40 years as efforts to diversify global trade partnerships continue.",
-    "whyItMatters": "For Ontario manufacturing, shifting trade exposure and export dynamics directly influence regional industrial demand, supply chains, and the broader economic stability of the manufacturing sector.",
-    "explainMore": "Prime Minister Mark Carney highlighted the milestone on Wednesday, noting that Canadian export channels are successfully expanding beyond traditional U.S. markets.\n\nThis ongoing diversification strategy comes at a critical juncture for Canadian industry, offering alternative avenues for domestic goods and industrial products amidst fluctuating trade policies.\n\nWith national leadership pushing to strengthen international trade ties, manufacturers and industrial operators must monitor how broader supply chain realignments impact material sourcing and international demand.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/167d881efe5164e45a1e0156222b51601cee0623c10b37129958b0bad84edf68.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "headline": "Manufacturing, gambling sectors boosted GDP by 0.2% in October: StatCan",
+    "summary": "Canada's economy expanded 0.2 per cent in October compared to September, led by goods-producing industries and a record lottery jackpot, partially offsetting September's 0.3 per cent decline.",
+    "whyItMatters": "As someone working in Ontario manufacturing, growth in the goods-producing sector directly reflects the pulse of industrial demand and broader economic resilience.",
+    "explainMore": "Statistics Canada reported that real gross domestic product grew by 0.2 per cent in October, providing a welcome offset to the 0.3 per cent contraction seen the previous month. Goods-producing industries played a central role in driving this modest recovery.\n\nWhile diverse sectors contributed to the monthly uptick—including a notable boost from a record lottery jackpot—the manufacturing sector's participation remains a key indicator of industrial stability across the country heading toward the end of the year.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP2878501-e1798034897473.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12200167/canada-non-u-s-exports-partnerships/"
+    "sourceUrl": "https://globalnews.ca/news/12204106/gdp-october-2026/"
   },
   "stories": [
     {
       "category": "Your Money",
-      "headline": "Stock markets rally for 3rd straight day after strong earnings results",
-      "summary": "Wall Street and global equities posted a third consecutive day of gains following strong corporate earnings and a perceived softening of U.S. President Donald Trump's approach on tariffs and criticism of the Federal Reserve.",
-      "whyItMatters": "Relief on the tariff and policy front directly supports investor sentiment and long-term market stability, easing near-term pressures on cross-border industrial sectors.",
-      "explainMore": "Equity markets surged as investors reacted positively to corporate financial disclosures and signs of moderating rhetoric regarding trade restrictions.\n\nThe S&P 500 advanced 1.47% to 727.39, reflecting broader risk-on sentiment across North American exchanges.\n\nFor long-term investors, the easing of immediate trade friction risks helps stabilize valuations across industrial and manufacturing supply chains.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177454219-e1797618340770.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "headline": "Some bank branches running out of cash after Ottawa’s cyberattack warning",
+      "summary": "Some Canadians report difficulty withdrawing cash following federal emergency advice and warnings of increased AI-driven cyber threats against financial institutions.",
+      "whyItMatters": "With variable mortgage commitments and long-term investments, keeping an eye on systemic stability and banking sector operational security is crucial.",
+      "explainMore": "A senior European banking regulator warned that AI attacks against financial institutions have significantly increased through 2026. Following federal emergency advice and warnings regarding these cyber risks, some bank branches reported running out of cash as customers sought to withdraw physical funds.\n\nWhile banking experts suggest these localized branch shortages are likely temporary, the intersection of advanced artificial intelligence threats and financial infrastructure has triggered intense public and political debate over deposit security and digital operational resilience.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/1f84cc0147891d2e6b64e774bc20dcf9cb4ebc4f904bccb46278dcaafc107970_d73a6b.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Money",
-      "sourceUrl": "https://globalnews.ca/news/12198564/stock-markets-wall-street-december/"
+      "sourceUrl": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.74%",
+        "value": "▲ 0.23%",
         "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▲ 1.47%",
-        "positive": true
+        "value": "▼ 0.38%",
+        "positive": false
       },
       {
         "name": "Oil",
-        "value": "▲ 0.44%",
+        "value": "▲ 3.37%",
         "positive": true
       },
       {
         "name": "CAD / USD",
-        "value": "0.6933",
+        "value": "0.6964",
         "positive": null
       }
     ],
-    "insight": "Equity markets rallied for a third straight session, driven by strong earnings and easing tariff concerns. The Canadian dollar holds at 0.6933 against the U.S. dollar, while oil trades higher at 136.62."
+    "insight": "The TSX edged up 0.23% alongside October's 0.2% GDP growth, while oil climbed 3.37% to 142.59. The Canadian dollar held at 0.6964 against the greenback."
   },
   "yourMoney": {
-    "headline": "Bank of Canada Policy Rate Holds at 2.75% Following 25 Basis Point Hike",
-    "summary": "With the Bank of Canada's overnight rate sitting at 2.75% following its December adjustment, variable-rate mortgage holders continue to navigate higher borrowing costs.",
-    "whyItMatters": "As a 5-year variable mortgage holder, tracking the central bank's policy rate trajectory remains essential for managing household cash flow and evaluating future interest rate risks.",
-    "source": "Bank of Canada",
-    "sourceUrl": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+    "headline": "As AI bank fears surge, is your retirement fund protected from cyberattack?",
+    "summary": "Canadians are re-evaluating the safety of long-term investments and retirement funds amid escalating warnings of AI-enabled cyberattacks on financial systems.",
+    "whyItMatters": "For long-term investors managing variable-rate mortgages and portfolios, understanding cybersecurity safeguards around financial institutions protects personal wealth from systemic tech disruptions.",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12201182/cyberattacks-retirement-cdic/"
   },
   "manufacturing": {
-    "headline": "Canada Invests $125M in Green Steel and Critical Minerals Processing Expansion",
-    "summary": "The federal government has announced a $125 million investment in ArcelorMittal Mining Canada to support facility expansion and a new pellet grinding, screening, and filtration system in Port-Cartier.",
-    "whyItMatters": "Continued public and private capital investment in domestic steel production and critical minerals reinforces Canada's industrial supply chain resilience and material availability for regional manufacturing operations.",
+    "headline": "Canada Advances Quantum Champions Program to Strengthen Sovereign Computing",
+    "summary": "The federal government is advancing the next phase of the Quantum Champions Program, proposing a $200 million investment to help Canadian quantum companies scale breakthrough technologies and bolster sovereign computing capabilities.",
+    "whyItMatters": "Advanced domestic computing and technology initiatives directly reinforce high-tech manufacturing, automation, and industrial engineering ecosystems in Canada.",
     "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-invests-in-the-future-of-green-steel-and-strengthens-its-leadership-in-critical-minerals-processing.html",
-    "engineeringHeadline": "National Defence Focuses on Infrastructure and Industrial Capacity",
-    "engineeringSummary": "National Defence spent 2026 in 'construction mode' as Prime Minister Mark Carney's administration ramps up defence spending to meet NATO alliance commitments, driving increased demand across domestic manufacturing and engineering sectors."
+    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-phase-quantum-champions-program-sovereign-computing.html",
+    "engineeringHeadline": "StatCan Reports October GDP Growth Led by Goods-Producing Sectors",
+    "engineeringSummary": "Statistics Canada's latest economic release highlights that manufacturing played a measurable role in lifting real GDP by 0.2% in October, offering steady operational grounding for industrial engineers and goods producers heading into the new year."
   },
   "world": {
-    "headline": "Germany Overhauls Intelligence Services Amid Rising Security Threats",
-    "summary": "The Bundesrat passed the Intelligence Reform Bill, overhauling Germany's intelligence services to address escalating Russian and extremist threats.",
-    "whyItMatters": "Geopolitical restructuring among major European allies highlights ongoing global security realigned priorities, impacting international industrial defense partnerships and European market stability.",
+    "headline": "Chipmaker stocks pressured as U.S. tightens export controls to China",
+    "summary": "Following U.S. congressional legislation designed to restrict foreign access to advanced computer chips, global tech stocks face pressure as Beijing warns of countermeasures against technological trade barriers.",
+    "whyItMatters": "Global semiconductor supply restrictions directly influence the cost, availability, and technological integration of automation hardware, robotics, and industrial control systems.",
     "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12198508/germany-intelligence-russian-threats/"
+    "sourceUrl": "https://globalnews.ca/news/12202577/wall-street-ai-chips-china/"
   },
   "lookingAhead": [
     {
-      "label": "March 31, 2027",
-      "text": "Deadline for Ontario's $20 million provincial fund for daycare safety barriers aimed at mitigating vehicle impact risks."
+      "label": "This Week",
+      "text": "Monitor ongoing developments regarding banking sector operational resilience and cash availability following federal cybersecurity advisories."
     },
     {
-      "label": "This Week",
-      "text": "Monitor retail activity and supply chain adjustments as Amazon Boxing Day sales and early holiday retail trends unfold."
+      "label": "Coming Weeks",
+      "text": "Watch for further updates on the federal Quantum Champions Program and domestic industrial manufacturing metrics as Statistics Canada releases incoming economic data."
     }
   ]
 }
