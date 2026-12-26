@@ -1,88 +1,98 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "morningSnapshot": {
-    "headline": "Canadian Economy Expands in October as Manufacturing Lifts GDP by 0.2%",
-    "summary": "Statistics Canada reports real GDP grew 0.2 per cent in October, supported by goods-producing industries, even as financial institutions face heightened warnings regarding AI-enabled cyber disruptions."
+    "headline": "The Ryan Report: Markets Close Positive Ahead of Break, Trade Pressures Mount",
+    "summary": "Good morning, Ryan. Wall Street finished a second straight winning week as trade optimism carried markets into the holiday closure. Meanwhile, new polling reveals 55% of Canadians favor delaying a U.S. trade deal until the Trump administration exits, and domestic economic data shows real GDP grew 0.2% in October. Here is your essential morning briefing tailored for Beamsville, Ontario."
   },
   "topStory": {
-    "category": "Canada",
-    "location": "Ottawa / National",
-    "headline": "Manufacturing, gambling sectors boosted GDP by 0.2% in October: StatCan",
-    "summary": "Canada's economy expanded 0.2 per cent in October compared to September, led by goods-producing industries and a record lottery jackpot, partially offsetting September's 0.3 per cent decline.",
-    "whyItMatters": "As someone working in Ontario manufacturing, growth in the goods-producing sector directly reflects the pulse of industrial demand and broader economic resilience.",
-    "explainMore": "Statistics Canada reported that real gross domestic product grew by 0.2 per cent in October, providing a welcome offset to the 0.3 per cent contraction seen the previous month. Goods-producing industries played a central role in driving this modest recovery.\n\nWhile diverse sectors contributed to the monthly uptick—including a notable boost from a record lottery jackpot—the manufacturing sector's participation remains a key indicator of industrial stability across the country heading toward the end of the year.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP2878501-e1798034897473.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "category": "Canada-US Trade",
+    "location": "Ottawa / Washington",
+    "headline": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
+    "summary": "As Canada braces for more U.S. tariffs in the new year, new polling suggests Canadians are not feeling very optimistic about securing a trade deal with the Trump administration.",
+    "whyItMatters": "Heightened trade friction and prospective tariffs directly impact cross-border supply chains, industrial input costs, and export demand for Ontario manufacturing.",
+    "explainMore": "Recent Ipsos polling indicates that 55% of Canadians would prefer to delay any U.S. trade negotiations until Donald Trump is out of office. This sentiment reflects deep-seated anxieties over impending tariff threats heading into the new year.\n\nFor industrial sectors across southern Ontario, the prospect of prolonged trade uncertainty complicates long-term capital planning, supply chain logistics, and pricing strategies for manufacturers dealing with raw materials like steel and aluminum.\n\nPolicy makers and industry leaders are closely monitoring these developments as Ottawa weighs its diplomatic and economic response to ongoing U.S. trade pressures.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-trade-deal.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12204106/gdp-october-2026/"
+    "sourceUrl": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/"
   },
   "stories": [
     {
-      "category": "Your Money",
-      "headline": "Some bank branches running out of cash after Ottawa’s cyberattack warning",
-      "summary": "Some Canadians report difficulty withdrawing cash following federal emergency advice and warnings of increased AI-driven cyber threats against financial institutions.",
-      "whyItMatters": "With variable mortgage commitments and long-term investments, keeping an eye on systemic stability and banking sector operational security is crucial.",
-      "explainMore": "A senior European banking regulator warned that AI attacks against financial institutions have significantly increased through 2026. Following federal emergency advice and warnings regarding these cyber risks, some bank branches reported running out of cash as customers sought to withdraw physical funds.\n\nWhile banking experts suggest these localized branch shortages are likely temporary, the intersection of advanced artificial intelligence threats and financial infrastructure has triggered intense public and political debate over deposit security and digital operational resilience.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/1f84cc0147891d2e6b64e774bc20dcf9cb4ebc4f904bccb46278dcaafc107970_d73a6b.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Money",
-      "sourceUrl": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/"
+      "category": "Economy",
+      "headline": "Real GDP grew 0.2% in October, partially offsetting September dip",
+      "summary": "Statistics Canada reported that real gross domestic product grew by 0.2% in October, recovering some ground after September's 0.3% decline.",
+      "whyItMatters": "Provides a clearer picture of national economic momentum as the Bank of Canada navigates monetary policy and interest rate paths affecting variable-rate mortgage holders.",
+      "explainMore": "The 0.2% uptick in October real GDP offers a modest sign of economic resilience following the contraction recorded in September. Statistics Canada's economic accounts highlight the fluctuating monthly rhythm of domestic output.\n\nWhile this modest growth helps stave off more severe recessionary fears, it underscores an economy operating under considerable strain from prior high interest rate cycles. The Governing Council continues to balance growth signals against inflation metrics during its policy deliberations.",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1000&q=80",
+      "source": "Statistics Canada - Economic Accounts",
+      "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm"
+    },
+    {
+      "category": "Cybersecurity",
+      "headline": "Rogers says customer data may have been accessed in cyberattack",
+      "summary": "Rogers reports that a third party gained unauthorized access to an internal system used by employees serving customers in Ontario, New Brunswick and Newfoundland and Labrador.",
+      "whyItMatters": "Highlights ongoing digital infrastructure and data security vulnerabilities affecting regional telecommunications and enterprise networks in Ontario.",
+      "explainMore": "The security incident involved unauthorized entry into an internal employee-facing system supporting telecommunications customers across multiple provinces, including Ontario. Rogers has initiated containment and investigative protocols to address the breach.\n\nIn an era where operational technology and enterprise software are increasingly interconnected, such breaches underscore the critical need for robust cybersecurity frameworks across all major Canadian service providers.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Hamilton",
+      "sourceUrl": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.23%",
+        "value": "▲ 0.64%",
         "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▼ 0.38%",
-        "positive": false
+        "value": "▲ 0.00%",
+        "positive": true
       },
       {
         "name": "Oil",
-        "value": "▲ 3.37%",
+        "value": "▲ 0.00%",
         "positive": true
       },
       {
         "name": "CAD / USD",
-        "value": "0.6964",
+        "value": "0.6974",
         "positive": null
       }
     ],
-    "insight": "The TSX edged up 0.23% alongside October's 0.2% GDP growth, while oil climbed 3.37% to 142.59. The Canadian dollar held at 0.6964 against the greenback."
+    "insight": "Wall Street closed out a positive week ahead of the Christmas break, buoyed by trade optimism. The Canadian dollar holds at 0.6974 against the USD, while oil stands at 136.02."
   },
   "yourMoney": {
-    "headline": "As AI bank fears surge, is your retirement fund protected from cyberattack?",
-    "summary": "Canadians are re-evaluating the safety of long-term investments and retirement funds amid escalating warnings of AI-enabled cyberattacks on financial systems.",
-    "whyItMatters": "For long-term investors managing variable-rate mortgages and portfolios, understanding cybersecurity safeguards around financial institutions protects personal wealth from systemic tech disruptions.",
-    "source": "Global News - Money",
-    "sourceUrl": "https://globalnews.ca/news/12201182/cyberattacks-retirement-cdic/"
+    "headline": "Bank of Canada Deliberations and Economic Growth Shape Mortgage Outlook",
+    "summary": "As Statistics Canada notes 0.2% GDP growth for October following September's decline, variable-rate mortgage holders continue to monitor central bank policy signals.",
+    "whyItMatters": "For 5-year variable mortgage holders, tracking the interplay between monthly GDP prints, inflation updates, and Bank of Canada Governing Council accounts is essential for anticipating interest rate trajectories.",
+    "source": "Bank of Canada",
+    "sourceUrl": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/"
   },
   "manufacturing": {
-    "headline": "Canada Advances Quantum Champions Program to Strengthen Sovereign Computing",
-    "summary": "The federal government is advancing the next phase of the Quantum Champions Program, proposing a $200 million investment to help Canadian quantum companies scale breakthrough technologies and bolster sovereign computing capabilities.",
-    "whyItMatters": "Advanced domestic computing and technology initiatives directly reinforce high-tech manufacturing, automation, and industrial engineering ecosystems in Canada.",
-    "source": "Canada.ca - Business & Industry",
-    "sourceUrl": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-phase-quantum-champions-program-sovereign-computing.html",
-    "engineeringHeadline": "StatCan Reports October GDP Growth Led by Goods-Producing Sectors",
-    "engineeringSummary": "Statistics Canada's latest economic release highlights that manufacturing played a measurable role in lifting real GDP by 0.2% in October, offering steady operational grounding for industrial engineers and goods producers heading into the new year."
+    "headline": "Canadians Brace for U.S. Tariffs Amid Stalled Trade Deal Sentiments",
+    "summary": "With 55% of Canadians favoring a delay in U.S. trade negotiations until the Trump administration changes, industrial manufacturers in Ontario face continued tariff uncertainties heading into the new year.",
+    "whyItMatters": "Cross-border trade tensions directly influence material sourcing, component pricing, and market competitiveness for Ontario-based heavy manufacturing and industrial engineering firms.",
+    "source": "Global News - Canada",
+    "sourceUrl": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
+    "engineeringHeadline": "Bank of Canada Highlights Financial Stability in the Age of AI and Advanced Tech",
+    "engineeringSummary": "Governor Tiff Macklem recently addressed how Canada can manage emerging financial stability risks while harnessing economic benefits from revolutionary technologies like artificial intelligence and automation."
   },
   "world": {
-    "headline": "Chipmaker stocks pressured as U.S. tightens export controls to China",
-    "summary": "Following U.S. congressional legislation designed to restrict foreign access to advanced computer chips, global tech stocks face pressure as Beijing warns of countermeasures against technological trade barriers.",
-    "whyItMatters": "Global semiconductor supply restrictions directly influence the cost, availability, and technological integration of automation hardware, robotics, and industrial control systems.",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12202577/wall-street-ai-chips-china/"
+    "headline": "Russian Missile Strikes Hit Kyiv After Christmas Truce Ends",
+    "summary": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen authorities reported, coming immediately after the conclusion of a disputed holiday ceasefire.",
+    "whyItMatters": "Ongoing geopolitical conflict in Eastern Europe continues to drive global energy price volatility, supply chain risks, and broader international security concerns.",
+    "source": "Global News - National",
+    "sourceUrl": "https://globalnews.ca/news/12207240/russia-ukraine-christmas-truce-ends/"
   },
   "lookingAhead": [
     {
       "label": "This Week",
-      "text": "Monitor ongoing developments regarding banking sector operational resilience and cash availability following federal cybersecurity advisories."
+      "text": "Monitor ongoing stock market activity for potential 'Santa Claus rally' trends through the final trading days of the year."
     },
     {
-      "label": "Coming Weeks",
-      "text": "Watch for further updates on the federal Quantum Champions Program and domestic industrial manufacturing metrics as Statistics Canada releases incoming economic data."
+      "label": "New Year",
+      "text": "Watch for developments regarding U.S. trade policy and potential tariff announcements as Canada-U.S. relations enter a critical phase."
     }
   ]
 }
