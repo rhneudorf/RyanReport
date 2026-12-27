@@ -1,37 +1,27 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "morningSnapshot": {
-    "headline": "The Ryan Report: Markets Close Positive Ahead of Break, Trade Pressures Mount",
-    "summary": "Good morning, Ryan. Wall Street finished a second straight winning week as trade optimism carried markets into the holiday closure. Meanwhile, new polling reveals 55% of Canadians favor delaying a U.S. trade deal until the Trump administration exits, and domestic economic data shows real GDP grew 0.2% in October. Here is your essential morning briefing tailored for Beamsville, Ontario."
+    "headline": "Trade Headwinds, Economic Growth Data, and Cyber Threats Shape the Morning Briefing for Beamsville",
+    "summary": "Good morning, Ryan. As southern Ontario navigates winter weather alerts and regional cybersecurity incidents, broader economic updates highlight flatlining growth, shifting trade sentiment heading into the new year, and steady market closes."
   },
   "topStory": {
     "category": "Canada-US Trade",
     "location": "Ottawa / Washington",
     "headline": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
-    "summary": "As Canada braces for more U.S. tariffs in the new year, new polling suggests Canadians are not feeling very optimistic about securing a trade deal with the Trump administration.",
-    "whyItMatters": "Heightened trade friction and prospective tariffs directly impact cross-border supply chains, industrial input costs, and export demand for Ontario manufacturing.",
-    "explainMore": "Recent Ipsos polling indicates that 55% of Canadians would prefer to delay any U.S. trade negotiations until Donald Trump is out of office. This sentiment reflects deep-seated anxieties over impending tariff threats heading into the new year.\n\nFor industrial sectors across southern Ontario, the prospect of prolonged trade uncertainty complicates long-term capital planning, supply chain logistics, and pricing strategies for manufacturers dealing with raw materials like steel and aluminum.\n\nPolicy makers and industry leaders are closely monitoring these developments as Ottawa weighs its diplomatic and economic response to ongoing U.S. trade pressures.",
+    "summary": "As Canada braces for more U.S. tariffs in the new year, new polling suggests that 55 per cent of Canadians want to delay a U.S. trade deal until Donald Trump has left office.",
+    "whyItMatters": "With U.S. tariffs and cross-border trade dynamics posing direct risks to Ontario manufacturing and industrial supply chains, trade negotiations remain a critical variable for your long-term outlook.",
+    "explainMore": "The latest Ipsos polling underlines widespread Canadian apprehension regarding the current U.S. administration as businesses prepare for potential tariff escalations in the upcoming year. For industrial sectors in Ontario, trade stability is paramount for component sourcing, equipment exports, and capital investment.\n\nWhile Wall Street closed out the week on a positive note driven by short-term trade optimism, Canadian sentiment reflects deep uncertainty over how Ottawa will manage cross-border pressures without compromising domestic economic interests.",
     "image": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-trade-deal.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Canada",
     "sourceUrl": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/"
   },
   "stories": [
     {
-      "category": "Economy",
-      "headline": "Real GDP grew 0.2% in October, partially offsetting September dip",
-      "summary": "Statistics Canada reported that real gross domestic product grew by 0.2% in October, recovering some ground after September's 0.3% decline.",
-      "whyItMatters": "Provides a clearer picture of national economic momentum as the Bank of Canada navigates monetary policy and interest rate paths affecting variable-rate mortgage holders.",
-      "explainMore": "The 0.2% uptick in October real GDP offers a modest sign of economic resilience following the contraction recorded in September. Statistics Canada's economic accounts highlight the fluctuating monthly rhythm of domestic output.\n\nWhile this modest growth helps stave off more severe recessionary fears, it underscores an economy operating under considerable strain from prior high interest rate cycles. The Governing Council continues to balance growth signals against inflation metrics during its policy deliberations.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1000&q=80",
-      "source": "Statistics Canada - Economic Accounts",
-      "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm"
-    },
-    {
-      "category": "Cybersecurity",
+      "category": "Local / Security",
       "headline": "Rogers says customer data may have been accessed in cyberattack",
-      "summary": "Rogers reports that a third party gained unauthorized access to an internal system used by employees serving customers in Ontario, New Brunswick and Newfoundland and Labrador.",
-      "whyItMatters": "Highlights ongoing digital infrastructure and data security vulnerabilities affecting regional telecommunications and enterprise networks in Ontario.",
-      "explainMore": "The security incident involved unauthorized entry into an internal employee-facing system supporting telecommunications customers across multiple provinces, including Ontario. Rogers has initiated containment and investigative protocols to address the breach.\n\nIn an era where operational technology and enterprise software are increasingly interconnected, such breaches underscore the critical need for robust cybersecurity frameworks across all major Canadian service providers.",
+      "summary": "Rogers reports that a third party gained unauthorized access to an internal system used by employees serving customers across Ontario, New Brunswick, and Newfoundland and Labrador.",
+      "whyItMatters": "Highlights ongoing digital infrastructure vulnerabilities directly affecting regional service providers and customers in Ontario.",
+      "explainMore": "The unauthorized access compromised an internal employee-facing system, raising immediate data security questions for customers across the province. Security analysts continue to evaluate the scope of the breach as telecom providers face mounting cyber threats to core operational networks.",
       "image": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Hamilton",
       "sourceUrl": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
@@ -46,53 +36,53 @@
       },
       {
         "name": "S&P 500",
-        "value": "▲ 0.00%",
+        "value": "▲ 0.79%",
         "positive": true
       },
       {
         "name": "Oil",
-        "value": "▲ 0.00%",
-        "positive": true
+        "value": "▼ 1.05%",
+        "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.6974",
+        "value": "0.6975",
         "positive": null
       }
     ],
-    "insight": "Wall Street closed out a positive week ahead of the Christmas break, buoyed by trade optimism. The Canadian dollar holds at 0.6974 against the USD, while oil stands at 136.02."
+    "insight": "North American equities finished the pre-holiday week in positive territory, with the S&P 500 advancing 0.79% and the TSX gaining 0.64%. Meanwhile, the Canadian dollar holds near 0.6975 USD, and oil pulled back slightly to $136.02."
   },
   "yourMoney": {
-    "headline": "Bank of Canada Deliberations and Economic Growth Shape Mortgage Outlook",
-    "summary": "As Statistics Canada notes 0.2% GDP growth for October following September's decline, variable-rate mortgage holders continue to monitor central bank policy signals.",
-    "whyItMatters": "For 5-year variable mortgage holders, tracking the interplay between monthly GDP prints, inflation updates, and Bank of Canada Governing Council accounts is essential for anticipating interest rate trajectories.",
-    "source": "Bank of Canada",
-    "sourceUrl": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/"
+    "headline": "Real GDP creeps up 0.2% in October as economy digests previous contraction",
+    "summary": "Statistics Canada reported that real gross domestic product grew 0.2% in October, partially offsetting September's 0.3% decline.",
+    "whyItMatters": "Suggish economic growth numbers reinforce the Bank of Canada's recent deliberation path, keeping variable mortgage rates sensitive to broader economic cooling.",
+    "source": "Statistics Canada - Economic Accounts",
+    "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm"
   },
   "manufacturing": {
-    "headline": "Canadians Brace for U.S. Tariffs Amid Stalled Trade Deal Sentiments",
-    "summary": "With 55% of Canadians favoring a delay in U.S. trade negotiations until the Trump administration changes, industrial manufacturers in Ontario face continued tariff uncertainties heading into the new year.",
-    "whyItMatters": "Cross-border trade tensions directly influence material sourcing, component pricing, and market competitiveness for Ontario-based heavy manufacturing and industrial engineering firms.",
+    "headline": "Federal AI Investment in Cohere Sparks Debate Over Industrial Policy Focus",
+    "summary": "Federal backing of up to $1.6 billion in artificial intelligence firm Cohere has drawn scrutiny from critics questioning government resource allocation.",
+    "whyItMatters": "As Ontario manufacturers look toward automation, robotics, and advanced software integration, federal technology spending sets the baseline for industrial innovation policy.",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
-    "engineeringHeadline": "Bank of Canada Highlights Financial Stability in the Age of AI and Advanced Tech",
-    "engineeringSummary": "Governor Tiff Macklem recently addressed how Canada can manage emerging financial stability risks while harnessing economic benefits from revolutionary technologies like artificial intelligence and automation."
+    "sourceUrl": "https://globalnews.ca/news/1220728/canada-cohere-investment-concerns/",
+    "engineeringHeadline": "Bank of Canada Emphasizes Financial Stability Amid Rapid AI Adoption",
+    "engineeringSummary": "Governor Tiff Macklem highlighted the importance of managing emerging risks to financial stability while harnessing automation and technological benefits across Canadian industry."
   },
   "world": {
-    "headline": "Russian Missile Strikes Hit Kyiv After Christmas Truce Ends",
-    "summary": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen authorities reported, coming immediately after the conclusion of a disputed holiday ceasefire.",
-    "whyItMatters": "Ongoing geopolitical conflict in Eastern Europe continues to drive global energy price volatility, supply chain risks, and broader international security concerns.",
+    "headline": "Russian Strikes Hit Kyiv After Christmas Truce as European Nations Track Drones",
+    "summary": "Renewed missile and drone attacks in Ukraine following the conclusion of a holiday ceasefire have left multiple casualties, while neighboring European nations report airspace incursions.",
+    "whyItMatters": "Heightened geopolitical friction and European security incidents continue to ripple through global energy markets, supply chains, and international trade sentiment.",
     "source": "Global News - National",
-    "sourceUrl": "https://globalnews.ca/news/12207240/russia-ukraine-christmas-truce-ends/"
+    "sourceUrl": "https://globalnews.ca/news/12207629/ukraine-10-dead-russian-attacks-european-nations-drone-crashes/"
   },
   "lookingAhead": [
     {
-      "label": "This Week",
-      "text": "Monitor ongoing stock market activity for potential 'Santa Claus rally' trends through the final trading days of the year."
+      "label": "New Year Trade Policy",
+      "text": "Monitor incoming developments regarding U.S. trade policy and potential tariff actions as industries prepare for early-year policy shifts."
     },
     {
-      "label": "New Year",
-      "text": "Watch for developments regarding U.S. trade policy and potential tariff announcements as Canada-U.S. relations enter a critical phase."
+      "label": "Economic & Regional Updates",
+      "text": "Watch for ongoing recovery metrics in Canadian manufacturing output and regional utility and infrastructure updates across southern Ontario."
     }
   ]
 }
