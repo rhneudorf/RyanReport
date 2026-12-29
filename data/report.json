@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "morningSnapshot": {
-    "headline": "Trade Headwinds, Economic Growth Data, and Cyber Threats Shape the Morning Briefing for Beamsville",
-    "summary": "Good morning, Ryan. As southern Ontario navigates winter weather alerts and regional cybersecurity incidents, broader economic updates highlight flatlining growth, shifting trade sentiment heading into the new year, and steady market closes."
+    "headline": "Geopolitical tensions and economic uncertainty take center stage as U.S. strikes on Cuba reverberate through markets and travel.",
+    "summary": "Good morning, Ryan. U.S. military strikes on Cuba have triggered widespread travel disruptions, heightened global economic uncertainty, and put pressure on travel and tech stocks. Meanwhile, domestic economic data shows real GDP growing by 0.2% in October, and the Bank of Canada continues to navigate monetary policy adjustments."
   },
   "topStory": {
-    "category": "Canada-US Trade",
-    "location": "Ottawa / Washington",
-    "headline": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
-    "summary": "As Canada braces for more U.S. tariffs in the new year, new polling suggests that 55 per cent of Canadians want to delay a U.S. trade deal until Donald Trump has left office.",
-    "whyItMatters": "With U.S. tariffs and cross-border trade dynamics posing direct risks to Ontario manufacturing and industrial supply chains, trade negotiations remain a critical variable for your long-term outlook.",
-    "explainMore": "The latest Ipsos polling underlines widespread Canadian apprehension regarding the current U.S. administration as businesses prepare for potential tariff escalations in the upcoming year. For industrial sectors in Ontario, trade stability is paramount for component sourcing, equipment exports, and capital investment.\n\nWhile Wall Street closed out the week on a positive note driven by short-term trade optimism, Canadian sentiment reflects deep uncertainty over how Ottawa will manage cross-border pressures without compromising domestic economic interests.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-trade-deal.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "category": "World",
+    "location": "Cuba",
+    "headline": "U.S. strikes on Cuba stoke global economic uncertainty and roil travel markets",
+    "summary": "The U.S. strikes on a naval shipyard in Havana's capital have sparked international concern, prompting travel warnings from Canada and immediate pressure on travel and tech stocks.",
+    "whyItMatters": "As a long-term investor watching global markets, heightened geopolitical volatility directly impacts sector stability, particularly in travel, logistics, and broader equity sentiment.",
+    "explainMore": "The U.S. strikes on Cuba represent a significant escalation in regional tensions, leading the travel sector to lead markets lower with airlines, cruise ships, and travel platforms coming under pressure. Canadian Prime Minister Justin Trudeau has urged the U.S. to respect Cuba's territorial independence and immediately begin meaningful discussions.\n\nIn response to the deteriorating security and airspace restrictions, Canada has issued an 'avoid all travel' advisory for Cuba. Global Affairs Canada has confirmed that over 1,500 Canadians are currently registered in the country, while the Canadian Armed Forces stated that no Canadian military personnel were involved in the planning or execution of the airstrikes.\n\nU.S. officials, including Donald Trump, defended the actions by arguing that preventative measures are necessary given rapid technological developments like drones, despite acknowledging a lack of evidence regarding an imminent attack. The fallout continues to disrupt Caribbean travel corridors, with major hubs like Miami International Airport reporting flight cancellations to Cuba.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177517987-e1798563758112.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/"
+    "sourceUrl": "https://globalnews.ca/news/12208867/cuba-strikes-economy-canada/"
   },
   "stories": [
     {
-      "category": "Local / Security",
-      "headline": "Rogers says customer data may have been accessed in cyberattack",
-      "summary": "Rogers reports that a third party gained unauthorized access to an internal system used by employees serving customers across Ontario, New Brunswick, and Newfoundland and Labrador.",
-      "whyItMatters": "Highlights ongoing digital infrastructure vulnerabilities directly affecting regional service providers and customers in Ontario.",
-      "explainMore": "The unauthorized access compromised an internal employee-facing system, raising immediate data security questions for customers across the province. Security analysts continue to evaluate the scope of the breach as telecom providers face mounting cyber threats to core operational networks.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Hamilton",
-      "sourceUrl": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+      "category": "Canada",
+      "headline": "Canadian Blood Services urges walk-ins amid online bookings cyberattack outage",
+      "summary": "Appointment systems remain temporarily offline due to a cyberattack, prompting calls for eligible donors to visit donation centers directly.",
+      "whyItMatters": "With cyberattacks increasingly targeting essential services across the country, maintaining operational resilience is critical.",
+      "explainMore": "Canadian Blood Services has experienced an online booking outage resulting from a cybersecurity incident, forcing the organization to rely on walk-in donors throughout the week.\n\nThis incident aligns with a broader trend of digital disruptions hitting Canadian infrastructure, governments, hospitals, and financial institutions, which has also driven increased public caution regarding digital systems and cash retention.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/10/36b0736b0a69705485036a958be47e6c7b82c3874161cb5bac38e0481f573583.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Canada",
+      "sourceUrl": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/"
     }
   ],
   "markets": {
@@ -36,53 +36,57 @@
       },
       {
         "name": "S&P 500",
-        "value": "▲ 0.79%",
-        "positive": true
+        "value": "▼ 0.22%",
+        "positive": false
       },
       {
         "name": "Oil",
-        "value": "▼ 1.05%",
+        "value": "▼ 0.38%",
         "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.6975",
+        "value": "0.6944",
         "positive": null
       }
     ],
-    "insight": "North American equities finished the pre-holiday week in positive territory, with the S&P 500 advancing 0.79% and the TSX gaining 0.64%. Meanwhile, the Canadian dollar holds near 0.6975 USD, and oil pulled back slightly to $136.02."
+    "insight": "TSX posted modest gains up 0.64% to 53.24, while the S&P 500 slipped 0.22% amid geopolitical jitters. Oil prices softened slightly to 135.5, and the Canadian dollar held steady at 0.6944 against the USD."
   },
   "yourMoney": {
-    "headline": "Real GDP creeps up 0.2% in October as economy digests previous contraction",
-    "summary": "Statistics Canada reported that real gross domestic product grew 0.2% in October, partially offsetting September's 0.3% decline.",
-    "whyItMatters": "Suggish economic growth numbers reinforce the Bank of Canada's recent deliberation path, keeping variable mortgage rates sensitive to broader economic cooling.",
+    "headline": "Real GDP edges up 0.2% in October as Bank of Canada evaluates economic trajectory",
+    "summary": "Statistics Canada reports a 0.2% growth in real GDP for October, partially offsetting September's 0.3% decline, as the central bank reviews monetary policy deliberations.",
+    "whyItMatters": "For a homeowner with a 5-year variable mortgage, tracking monthly GDP prints and Bank of Canada deliberation summaries provides vital signals on future interest rate directions.",
     "source": "Statistics Canada - Economic Accounts",
     "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm"
   },
   "manufacturing": {
-    "headline": "Federal AI Investment in Cohere Sparks Debate Over Industrial Policy Focus",
-    "summary": "Federal backing of up to $1.6 billion in artificial intelligence firm Cohere has drawn scrutiny from critics questioning government resource allocation.",
-    "whyItMatters": "As Ontario manufacturers look toward automation, robotics, and advanced software integration, federal technology spending sets the baseline for industrial innovation policy.",
+    "headline": "Broader economic uncertainty poses monitoring challenges for industrial supply chains",
+    "summary": "As global geopolitical tensions rise following U.S. strikes in the Caribbean, Canadian manufacturers keep a close eye on input costs, trade stability, and technological security.",
+    "whyItMatters": "Uncertainty in global trade and shipping corridors can influence raw material pricing and component availability across Ontario's industrial and manufacturing sectors.",
     "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/1220728/canada-cohere-investment-concerns/",
-    "engineeringHeadline": "Bank of Canada Emphasizes Financial Stability Amid Rapid AI Adoption",
-    "engineeringSummary": "Governor Tiff Macklem highlighted the importance of managing emerging risks to financial stability while harnessing automation and technological benefits across Canadian industry."
+    "sourceUrl": "https://globalnews.ca/news/12208867/cuba-strikes-economy-canada/",
+    "engineeringHeadline": "Cybersecurity resilience takes priority across digital engineering and operational infrastructure",
+    "engineeringSummary": "Recent cyber incidents affecting Canadian institutions highlight the ongoing need for robust digital safeguards across automated systems, enterprise networks, and connected industrial environments."
   },
   "world": {
-    "headline": "Russian Strikes Hit Kyiv After Christmas Truce as European Nations Track Drones",
-    "summary": "Renewed missile and drone attacks in Ukraine following the conclusion of a holiday ceasefire have left multiple casualties, while neighboring European nations report airspace incursions.",
-    "whyItMatters": "Heightened geopolitical friction and European security incidents continue to ripple through global energy markets, supply chains, and international trade sentiment.",
-    "source": "Global News - National",
-    "sourceUrl": "https://globalnews.ca/news/12207629/ukraine-10-dead-russian-attacks-european-nations-drone-crashes/"
+    "headline": "Global markets react to U.S. military strikes on Cuban targets",
+    "summary": "International reactions mount as diplomatic appeals follow U.S. airstrikes on naval facilities in Havana.",
+    "whyItMatters": "Geopolitical shocks involving energy transit routes, regional stability, and international trade policies directly ripple into global manufacturing supply chains and investor portfolios.",
+    "source": "Global News - World",
+    "sourceUrl": "https://globalnews.ca/news/12208845/us-strikes-cuba-reasons/"
   },
   "lookingAhead": [
     {
-      "label": "New Year Trade Policy",
-      "text": "Monitor incoming developments regarding U.S. trade policy and potential tariff actions as industries prepare for early-year policy shifts."
+      "label": "This Week",
+      "text": "Monitor ongoing travel disruptions and Caribbean airspace restrictions following U.S. military actions."
     },
     {
-      "label": "Economic & Regional Updates",
-      "text": "Watch for ongoing recovery metrics in Canadian manufacturing output and regional utility and infrastructure updates across southern Ontario."
+      "label": "This Week",
+      "text": "Track updates regarding Canadian Blood Services' online booking restoration and alternative walk-in donation procedures."
+    },
+    {
+      "label": "Ongoing",
+      "text": "Keep watch on broader market volatility affecting travel and tech sectors amidst heightened global uncertainty."
     }
   ]
 }
