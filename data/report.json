@@ -1,92 +1,88 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "morningSnapshot": {
-    "headline": "Geopolitical tensions and economic uncertainty take center stage as U.S. strikes on Cuba reverberate through markets and travel.",
-    "summary": "Good morning, Ryan. U.S. military strikes on Cuba have triggered widespread travel disruptions, heightened global economic uncertainty, and put pressure on travel and tech stocks. Meanwhile, domestic economic data shows real GDP growing by 0.2% in October, and the Bank of Canada continues to navigate monetary policy adjustments."
+    "headline": "Geopolitical Tensions Weigh on Markets; Economic Data Shows Modest GDP Growth",
+    "summary": "Global markets react to U.S. military strikes in Cuba as travel and tech sectors take pressure. Domestically, Canadian real GDP grew 0.2% in October, partially offsetting September's contraction, while the Bank of Canada navigates ongoing monetary policy."
   },
   "topStory": {
     "category": "World",
-    "location": "Cuba",
-    "headline": "U.S. strikes on Cuba stoke global economic uncertainty and roil travel markets",
-    "summary": "The U.S. strikes on a naval shipyard in Havana's capital have sparked international concern, prompting travel warnings from Canada and immediate pressure on travel and tech stocks.",
-    "whyItMatters": "As a long-term investor watching global markets, heightened geopolitical volatility directly impacts sector stability, particularly in travel, logistics, and broader equity sentiment.",
-    "explainMore": "The U.S. strikes on Cuba represent a significant escalation in regional tensions, leading the travel sector to lead markets lower with airlines, cruise ships, and travel platforms coming under pressure. Canadian Prime Minister Justin Trudeau has urged the U.S. to respect Cuba's territorial independence and immediately begin meaningful discussions.\n\nIn response to the deteriorating security and airspace restrictions, Canada has issued an 'avoid all travel' advisory for Cuba. Global Affairs Canada has confirmed that over 1,500 Canadians are currently registered in the country, while the Canadian Armed Forces stated that no Canadian military personnel were involved in the planning or execution of the airstrikes.\n\nU.S. officials, including Donald Trump, defended the actions by arguing that preventative measures are necessary given rapid technological developments like drones, despite acknowledging a lack of evidence regarding an imminent attack. The fallout continues to disrupt Caribbean travel corridors, with major hubs like Miami International Airport reporting flight cancellations to Cuba.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177517987-e1798563758112.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12208867/cuba-strikes-economy-canada/"
+    "location": "Washington / Havana",
+    "headline": "World leaders skeptical of Trump’s justifications for attacking Cuba",
+    "summary": "Following U.S. military airstrikes on a naval shipyard in Havana, world leaders remain skeptical of justifications offered by Donald Trump, prompting a call from the Pope for urgent U.S.-Cuba talks.",
+    "whyItMatters": "Geopolitical shocks in the western hemisphere carry direct implications for global supply chains, energy markets, and international trade stability.",
+    "explainMore": "The recent military intervention in Cuba follows a series of regional actions throughout 2026 that have been tied by analysts to the 'Donroe Doctrine'. The strikes have triggered immediate volatility across global equity markets, heavily pressuring travel-related stocks including airlines and cruise lines.\n\nWorld leaders have expressed widespread skepticism regarding the administration's stated rationale for the attacks. In response to the escalation, the Holy See and international bodies are pressing for diplomatic de-escalation and immediate bilateral discussions to prevent further regional destabilization.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/e486f651ee3c5a0507021e56e1c2b0eeb1080cfa405a866eb3e3d18beb63e8de.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "source": "Global News - World",
+    "sourceUrl": "https://globalnews.ca/news/12209216/world-leaders-skeptical-of-trumps-justifications-for-attacking-cuba/"
   },
   "stories": [
     {
-      "category": "Canada",
-      "headline": "Canadian Blood Services urges walk-ins amid online bookings cyberattack outage",
-      "summary": "Appointment systems remain temporarily offline due to a cyberattack, prompting calls for eligible donors to visit donation centers directly.",
-      "whyItMatters": "With cyberattacks increasingly targeting essential services across the country, maintaining operational resilience is critical.",
-      "explainMore": "Canadian Blood Services has experienced an online booking outage resulting from a cybersecurity incident, forcing the organization to rely on walk-in donors throughout the week.\n\nThis incident aligns with a broader trend of digital disruptions hitting Canadian infrastructure, governments, hospitals, and financial institutions, which has also driven increased public caution regarding digital systems and cash retention.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/10/36b0736b0a69705485036a958be47e6c7b82c3874161cb5bac38e0481f573583.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "category": "Technology",
+      "headline": "Google’s Gemini AI code stolen in hack experts say is ‘chilling’",
+      "summary": "A rogue actor exploited an employee credential vulnerability to access copies of source code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "whyItMatters": "As industrial automation and AI integration accelerate, cybersecurity vulnerabilities in core software platforms represent critical operational risks.",
+      "explainMore": "Google disclosed that an unauthorized individual managed to compromise an internal employee credential, granting them access to sensitive proprietary code bases for Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nCybersecurity experts have characterized the breach as alarming due to the high-value nature of foundational AI architectures and the ease with which credential-based entry points can be exploited in large technology organizations.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Gemini-e1798651066766.jpg?quality=65&strip=all&w=720&h=480&crop=1",
       "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/"
+      "sourceUrl": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.64%",
+        "value": "▲ 0.21%",
         "positive": true
       },
       {
         "name": "S&P 500",
-        "value": "▼ 0.22%",
+        "value": "▼ 0.90%",
         "positive": false
       },
       {
         "name": "Oil",
-        "value": "▼ 0.38%",
+        "value": "▼ 2.12%",
         "positive": false
       },
       {
         "name": "CAD / USD",
-        "value": "0.6944",
+        "value": "0.6937",
         "positive": null
       }
     ],
-    "insight": "TSX posted modest gains up 0.64% to 53.24, while the S&P 500 slipped 0.22% amid geopolitical jitters. Oil prices softened slightly to 135.5, and the Canadian dollar held steady at 0.6944 against the USD."
+    "insight": "The TSX edges up 0.21% while U.S. equities face downward pressure from geopolitical concerns. Oil prices pull back over 2% to 130.31, and the Canadian dollar holds around 0.6937 against the greenback."
   },
   "yourMoney": {
-    "headline": "Real GDP edges up 0.2% in October as Bank of Canada evaluates economic trajectory",
-    "summary": "Statistics Canada reports a 0.2% growth in real GDP for October, partially offsetting September's 0.3% decline, as the central bank reviews monetary policy deliberations.",
-    "whyItMatters": "For a homeowner with a 5-year variable mortgage, tracking monthly GDP prints and Bank of Canada deliberation summaries provides vital signals on future interest rate directions.",
+    "headline": "Real GDP grew 0.2% in October as economy absorbs prior contractions",
+    "summary": "Statistics Canada reported that real gross domestic product grew 0.2% in October, partially offsetting a 0.3% decline recorded in September.",
+    "whyItMatters": "Sustained economic growth metrics directly influence Bank of Canada rate deliberations, which dictate variable mortgage pricing and borrowing costs for homeowners.",
     "source": "Statistics Canada - Economic Accounts",
     "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm"
   },
   "manufacturing": {
-    "headline": "Broader economic uncertainty poses monitoring challenges for industrial supply chains",
-    "summary": "As global geopolitical tensions rise following U.S. strikes in the Caribbean, Canadian manufacturers keep a close eye on input costs, trade stability, and technological security.",
-    "whyItMatters": "Uncertainty in global trade and shipping corridors can influence raw material pricing and component availability across Ontario's industrial and manufacturing sectors.",
-    "source": "Global News - Canada",
-    "sourceUrl": "https://globalnews.ca/news/12208867/cuba-strikes-economy-canada/",
-    "engineeringHeadline": "Cybersecurity resilience takes priority across digital engineering and operational infrastructure",
-    "engineeringSummary": "Recent cyber incidents affecting Canadian institutions highlight the ongoing need for robust digital safeguards across automated systems, enterprise networks, and connected industrial environments."
+    "headline": "AI Leaders and Tech Governance Under Congressional Review",
+    "summary": "As software engineering and automated systems advance rapidly, tech industry leaders prepare to testify before U.S. legislators regarding development pace and safety.",
+    "whyItMatters": "Regulatory scrutiny on artificial intelligence and automation frameworks will shape deployment standards across advanced engineering and industrial manufacturing sectors.",
+    "source": "Global News - World",
+    "sourceUrl": "https://globalnews.ca/news/12209189/ai-us-congress-testimony/",
+    "engineeringHeadline": "Canadian Astronauts Complete Orbital Repairs on ISS Systems",
+    "engineeringSummary": "Canadian and U.S. astronauts successfully concluded a six-hour and 27-minute spacewalk to restore a faulty cooling system and repair broken International Space Station modules, highlighting complex remote engineering execution."
   },
   "world": {
-    "headline": "Global markets react to U.S. military strikes on Cuban targets",
-    "summary": "International reactions mount as diplomatic appeals follow U.S. airstrikes on naval facilities in Havana.",
-    "whyItMatters": "Geopolitical shocks involving energy transit routes, regional stability, and international trade policies directly ripple into global manufacturing supply chains and investor portfolios.",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12208845/us-strikes-cuba-reasons/"
+    "headline": "Travel and Tech Markets React to U.S. Military Action in Caribbean",
+    "summary": "Global financial markets reprice risk following military strikes in Cuba, with travel, cruise, and airline operators leading sector-wide declines.",
+    "whyItMatters": "Geopolitical instability and security interventions disrupt commercial transport networks and introduce volatility into international investment portfolios.",
+    "source": "Global News - Money",
+    "sourceUrl": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/"
   },
   "lookingAhead": [
     {
-      "label": "This Week",
-      "text": "Monitor ongoing travel disruptions and Caribbean airspace restrictions following U.S. military actions."
+      "label": "February 2027",
+      "text": "The release schedule for Statistics Canada's 2026 census results begins, offering updated demographic profiles for businesses and regional governments."
     },
     {
-      "label": "This Week",
-      "text": "Track updates regarding Canadian Blood Services' online booking restoration and alternative walk-in donation procedures."
-    },
-    {
-      "label": "Ongoing",
-      "text": "Keep watch on broader market volatility affecting travel and tech sectors amidst heightened global uncertainty."
+      "label": "February 2027",
+      "text": "Artificial intelligence company leaders are scheduled to testify before U.S. Congress amid rising industry development pressures and regulatory scrutiny."
     }
   ]
 }
