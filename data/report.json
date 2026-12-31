@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "morningSnapshot": {
-    "headline": "Geopolitical Tensions Weigh on Markets; Economic Data Shows Modest GDP Growth",
-    "summary": "Global markets react to U.S. military strikes in Cuba as travel and tech sectors take pressure. Domestically, Canadian real GDP grew 0.2% in October, partially offsetting September's contraction, while the Bank of Canada navigates ongoing monetary policy."
+    "headline": "Tariff Threats Loom Over Industrial Metals as Markets Press Lower",
+    "summary": "As 2026 closes, Canadian manufacturing and trade face renewed U.S. tariff pressures on copper, steel, and autos while broader markets absorb geopolitical strains."
   },
   "topStory": {
-    "category": "World",
-    "location": "Washington / Havana",
-    "headline": "World leaders skeptical of Trump’s justifications for attacking Cuba",
-    "summary": "Following U.S. military airstrikes on a naval shipyard in Havana, world leaders remain skeptical of justifications offered by Donald Trump, prompting a call from the Pope for urgent U.S.-Cuba talks.",
-    "whyItMatters": "Geopolitical shocks in the western hemisphere carry direct implications for global supply chains, energy markets, and international trade stability.",
-    "explainMore": "The recent military intervention in Cuba follows a series of regional actions throughout 2026 that have been tied by analysts to the 'Donroe Doctrine'. The strikes have triggered immediate volatility across global equity markets, heavily pressuring travel-related stocks including airlines and cruise lines.\n\nWorld leaders have expressed widespread skepticism regarding the administration's stated rationale for the attacks. In response to the escalation, the Holy See and international bodies are pressing for diplomatic de-escalation and immediate bilateral discussions to prevent further regional destabilization.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/12/e486f651ee3c5a0507021e56e1c2b0eeb1080cfa405a866eb3e3d18beb63e8de.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12209216/world-leaders-skeptical-of-trumps-justifications-for-attacking-cuba/"
+    "category": "Canada-US Trade",
+    "location": "Beamsville, Ontario",
+    "headline": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
+    "summary": "Canadian automakers and steel producers are ringing in the new year with the threat of additional U.S. tariffs as a new trade deal between the two countries remains out of reach.",
+    "whyItMatters": "As an Ontario professional working in hydraulic cylinder manufacturing, trade barriers directly impact regional supply chains, input costs, and long-term project planning.",
+    "explainMore": "Canadian automakers and steel producers face severe uncertainty as the new year begins, with bilateral trade discussions failing to secure a definitive agreement. The persistent threat of U.S. trade penalties creates immediate planning challenges for cross-border industrial supply chains across Ontario.\n\nIndustrial sectors remain on high alert as trade policy shifts rapidly in Washington, affecting everything from raw material sourcing to finished component exports. Producers must navigate these headwinds while managing broader cost pressures across the domestic manufacturing landscape.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/12/Auto-tariffs.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "source": "Global News - Canada",
+    "sourceUrl": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/"
   },
   "stories": [
     {
-      "category": "Technology",
-      "headline": "Google’s Gemini AI code stolen in hack experts say is ‘chilling’",
-      "summary": "A rogue actor exploited an employee credential vulnerability to access copies of source code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "whyItMatters": "As industrial automation and AI integration accelerate, cybersecurity vulnerabilities in core software platforms represent critical operational risks.",
-      "explainMore": "Google disclosed that an unauthorized individual managed to compromise an internal employee credential, granting them access to sensitive proprietary code bases for Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nCybersecurity experts have characterized the breach as alarming due to the high-value nature of foundational AI architectures and the ease with which credential-based entry points can be exploited in large technology organizations.",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Gemini-e1798651066766.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "source": "Global News - Canada",
-      "sourceUrl": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/"
+      "category": "Your Money",
+      "headline": "Key tax changes Canadians can expect in 2027",
+      "summary": "Canada’s upcoming tax season is slated to bring several changes in the new year. Here is what Canadians can expect when filing their taxes in 2027.",
+      "whyItMatters": "Staying ahead of upcoming regulatory and tax shifts helps homeowners and long-term investors optimize their personal financial strategies as the new year begins.",
+      "explainMore": "As the calendar turns to 2027, Canadian taxpayers prepare for new filing rules and adjustments that will impact personal financial planning and return preparation.\n\nUnderstanding these upcoming modifications early allows individuals to better position their investments, deductions, and corporate or personal filings ahead of the official tax season.",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/tax-changes-2027.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "source": "Global News - Money",
+      "sourceUrl": "https://globalnews.ca/news/12210044/tax-changes-2027-canada/"
     }
   ],
   "markets": {
     "items": [
       {
         "name": "TSX",
-        "value": "▲ 0.21%",
-        "positive": true
+        "value": "▼ 0.49%",
+        "positive": false
       },
       {
         "name": "S&P 500",
@@ -46,43 +46,47 @@
       },
       {
         "name": "CAD / USD",
-        "value": "0.6937",
+        "value": "0.6924",
         "positive": null
       }
     ],
-    "insight": "The TSX edges up 0.21% while U.S. equities face downward pressure from geopolitical concerns. Oil prices pull back over 2% to 130.31, and the Canadian dollar holds around 0.6937 against the greenback."
+    "insight": "Domestic equities and commodities softened heading into year-end, with the TSX down 0.49% to 53.09 and oil pulling back over 2% to 130.31. The Canadian dollar remains under pressure at 0.6924 USD amid ongoing trade and geopolitical concerns."
   },
   "yourMoney": {
-    "headline": "Real GDP grew 0.2% in October as economy absorbs prior contractions",
-    "summary": "Statistics Canada reported that real gross domestic product grew 0.2% in October, partially offsetting a 0.3% decline recorded in September.",
-    "whyItMatters": "Sustained economic growth metrics directly influence Bank of Canada rate deliberations, which dictate variable mortgage pricing and borrowing costs for homeowners.",
+    "headline": "Reviewing Fixed-Income Deliberations and Economic Growth",
+    "summary": "Recent Bank of Canada Governing Council accounts and Statistics Canada figures show real GDP grew 0.2% in October, offsetting a 0.3% decline in September.",
+    "whyItMatters": "Modest GDP growth and recent monetary policy deliberations provide crucial context for variable-rate mortgage holders navigating interest rate trajectories in 2027.",
     "source": "Statistics Canada - Economic Accounts",
     "sourceUrl": "https://www.statcan.gc.ca/daily-quotidien/261223/dq261223a-eng.htm"
   },
   "manufacturing": {
-    "headline": "AI Leaders and Tech Governance Under Congressional Review",
-    "summary": "As software engineering and automated systems advance rapidly, tech industry leaders prepare to testify before U.S. legislators regarding development pace and safety.",
-    "whyItMatters": "Regulatory scrutiny on artificial intelligence and automation frameworks will shape deployment standards across advanced engineering and industrial manufacturing sectors.",
-    "source": "Global News - World",
-    "sourceUrl": "https://globalnews.ca/news/12209189/ai-us-congress-testimony/",
-    "engineeringHeadline": "Canadian Astronauts Complete Orbital Repairs on ISS Systems",
-    "engineeringSummary": "Canadian and U.S. astronauts successfully concluded a six-hour and 27-minute spacewalk to restore a faulty cooling system and repair broken International Space Station modules, highlighting complex remote engineering execution."
+    "headline": "Trump to slap 15% tariff on all refined copper imports starting Jan. 1",
+    "summary": "Canada exported $1.8 billion in refined copper products in 2024, with virtually all of it heading to the United States.",
+    "whyItMatters": "New 15% tariffs on refined copper directly impact industrial input costs for manufacturers relying on metal components, copper wiring, and fluid power systems.",
+    "source": "Global News - National",
+    "sourceUrl": "https://globalnews.ca/news/12210966/donald-trump-tariffs-copper/",
+    "engineeringHeadline": "Advanced Neuralink Brain-Computer Interfaces Expand Engineering Horizons",
+    "engineeringSummary": "While heavy industrial automation relies on robotics and CAD/CAM, breakthrough applications like the Neuralink brain chip—implanted in a handful of Canadians including a paralyzed Ontario man—highlight rapid advancements in human-machine interface technology that continue to push engineering boundaries."
   },
   "world": {
-    "headline": "Travel and Tech Markets React to U.S. Military Action in Caribbean",
-    "summary": "Global financial markets reprice risk following military strikes in Cuba, with travel, cruise, and airline operators leading sector-wide declines.",
-    "whyItMatters": "Geopolitical instability and security interventions disrupt commercial transport networks and introduce volatility into international investment portfolios.",
+    "headline": "Travel, tech stocks under pressure after U.S. strikes on Cuba",
+    "summary": "Global markets reacted to geopolitical tensions as travel and technology sectors faced downward pressure following U.S. airstrikes on a naval shipyard in Havana.",
+    "whyItMatters": "Geopolitical escalation in the Caribbean introduces volatility into global energy and technology markets, rippling through international supply chains and investor sentiment.",
     "source": "Global News - Money",
     "sourceUrl": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/"
   },
   "lookingAhead": [
     {
-      "label": "February 2027",
-      "text": "The release schedule for Statistics Canada's 2026 census results begins, offering updated demographic profiles for businesses and regional governments."
+      "label": "January 1, 2027",
+      "text": "New U.S. tariffs on refined copper imports and potential trade measures take effect."
     },
     {
-      "label": "February 2027",
-      "text": "Artificial intelligence company leaders are scheduled to testify before U.S. Congress amid rising industry development pressures and regulatory scrutiny."
+      "label": "This Week",
+      "text": "Monitor broader market reactions to recent geopolitical developments in Cuba and ongoing Canada-U.S. trade negotiations."
+    },
+    {
+      "label": "Upcoming 2027 Tax Season",
+      "text": "Prepare for upcoming federal and provincial tax rule changes ahead of filing."
     }
   ]
 }
